@@ -1,0 +1,1 @@
+ALTER TABLE "t_history" ADD COLUMN "sale_status" INTEGER;

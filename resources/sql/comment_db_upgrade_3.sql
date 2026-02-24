@@ -1,0 +1,1 @@
+ALTER TABLE `t_comment_send_post` ADD COLUMN `take_drive_license_length_time` INTEGER;

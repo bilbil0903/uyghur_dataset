@@ -1,0 +1,2 @@
+ALTER TABLE t_draft ADD COLUMN `system_tag_code` TEXT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `system_tag_type` TEXT DEFAULT NULL;

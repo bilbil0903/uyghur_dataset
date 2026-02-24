@@ -1,0 +1,1687 @@
+[
+  {
+    "name": "阿坝",
+    "translate": "아바종족쟁족자치주",
+    "cityCode": "513200"
+  },
+  {
+    "name": "阿克苏",
+    "translate": "아크수 지구",
+    "cityCode": "652900"
+  },
+  {
+    "name": "阿拉善盟",
+    "translate": "아라샨멩",
+    "cityCode": "152900"
+  },
+  {
+    "name": "阿勒泰",
+    "translate": "알타이 지구",
+    "cityCode": "654300"
+  },
+  {
+    "name": "阿里",
+    "translate": "알리 지구",
+    "cityCode": "542500"
+  },
+  {
+    "name": "安康",
+    "translate": "안강시",
+    "cityCode": "610900"
+  },
+  {
+    "name": "安庆",
+    "translate": "안칭시",
+    "cityCode": "340800"
+  },
+  {
+    "name": "安顺",
+    "translate": "안쑨시",
+    "cityCode": "520400"
+  },
+  {
+    "name": "安阳",
+    "translate": "안양",
+    "cityCode": "410500"
+  },
+  {
+    "name": "鞍山",
+    "translate": "안산",
+    "cityCode": "210300"
+  },
+  {
+    "name": "巴彦淖尔",
+    "translate": "바얀노르",
+    "cityCode": "150800"
+  },
+  {
+    "name": "巴音郭楞",
+    "translate": "바이온궈량시",
+    "cityCode": "652800"
+  },
+  {
+    "name": "巴中",
+    "translate": "파중",
+    "cityCode": "511900"
+  },
+  {
+    "name": "白城",
+    "translate": "백성",
+    "cityCode": "220800"
+  },
+  {
+    "name": "白山",
+    "translate": "백산",
+    "cityCode": "220600"
+  },
+  {
+    "name": "白银",
+    "translate": "백은시",
+    "cityCode": "620400"
+  },
+  {
+    "name": "百色",
+    "translate": "백색",
+    "cityCode": "451000"
+  },
+  {
+    "name": "蚌埠",
+    "translate": "방부",
+    "cityCode": "340300"
+  },
+  {
+    "name": "包头",
+    "translate": "포두",
+    "cityCode": "150200"
+  },
+  {
+    "name": "宝鸡",
+    "translate": "포기시",
+    "cityCode": "610300"
+  },
+  {
+    "name": "保定",
+    "translate": "보정",
+    "cityCode": "130600"
+  },
+  {
+    "name": "保山",
+    "translate": "바오산시",
+    "cityCode": "530500"
+  },
+  {
+    "name": "北海",
+    "translate": "북해",
+    "cityCode": "450500"
+  },
+  {
+    "name": "北京",
+    "translate": "북경",
+    "cityCode": "110000"
+  },
+  {
+    "name": "本溪",
+    "translate": "본시",
+    "cityCode": "210500"
+  },
+  {
+    "name": "毕节",
+    "translate": "비제시",
+    "cityCode": "520500"
+  },
+  {
+    "name": "滨州",
+    "translate": "빈저우시",
+    "cityCode": "371600"
+  },
+  {
+    "name": "亳州",
+    "translate": "백저우시",
+    "cityCode": "341600"
+  },
+  {
+    "name": "博尔塔拉",
+    "translate": "볼타라모시",
+    "cityCode": "652700"
+  },
+  {
+    "name": "沧州",
+    "translate": "창주",
+    "cityCode": "130900"
+  },
+  {
+    "name": "昌都",
+    "translate": "창두시",
+    "cityCode": "540300"
+  },
+  {
+    "name": "昌吉",
+    "translate": "창지시",
+    "cityCode": "652300"
+  },
+  {
+    "name": "常德",
+    "translate": "장덕",
+    "cityCode": "430700"
+  },
+  {
+    "name": "常州",
+    "translate": "장주",
+    "cityCode": "320400"
+  },
+  {
+    "name": "朝阳",
+    "translate": "조양",
+    "cityCode": "110105"
+  },
+  {
+    "name": "潮州",
+    "translate": "조주",
+    "cityCode": "445100"
+  },
+  {
+    "name": "郴州",
+    "translate": "진주",
+    "cityCode": "431000"
+  },
+  {
+    "name": "成都",
+    "translate": "성두",
+    "cityCode": "510100"
+  },
+  {
+    "name": "承德",
+    "translate": "승덕",
+    "cityCode": "130800"
+  },
+  {
+    "name": "池州",
+    "translate": "치저우시",
+    "cityCode": "341700"
+  },
+  {
+    "name": "赤峰",
+    "translate": "적봉",
+    "cityCode": "150400"
+  },
+  {
+    "name": "崇左",
+    "translate": "숭좌",
+    "cityCode": "451400"
+  },
+  {
+    "name": "滁州",
+    "translate": "축저우시",
+    "cityCode": "341100"
+  },
+  {
+    "name": "楚雄",
+    "translate": "초웅이족자치주",
+    "cityCode": "532300"
+  },
+  {
+    "name": "达州",
+    "translate": "달주",
+    "cityCode": "511700"
+  },
+  {
+    "name": "大理",
+    "translate": "대리백족자치주",
+    "cityCode": "532900"
+  },
+  {
+    "name": "大连",
+    "translate": "대련",
+    "cityCode": "210200"
+  },
+  {
+    "name": "大庆",
+    "translate": "대칭",
+    "cityCode": "230600"
+  },
+  {
+    "name": "大同",
+    "translate": "대동",
+    "cityCode": "140200"
+  },
+  {
+    "name": "大兴安岭",
+    "translate": "대형안령 지구",
+    "cityCode": "232700"
+  },
+  {
+    "name": "丹东",
+    "translate": "단둥",
+    "cityCode": "210600"
+  },
+  {
+    "name": "儋州",
+    "translate": "단주",
+    "cityCode": "460400"
+  },
+  {
+    "name": "德宏",
+    "translate": "덕홍다이족경포족자치주",
+    "cityCode": "533100"
+  },
+  {
+    "name": "德阳",
+    "translate": "덕양",
+    "cityCode": "510600"
+  },
+  {
+    "name": "德州",
+    "translate": "덕저우시",
+    "cityCode": "371400"
+  },
+  {
+    "name": "迪庆",
+    "translate": "디청종족자치주",
+    "cityCode": "533400"
+  },
+  {
+    "name": "定西",
+    "translate": "정서시",
+    "cityCode": "621100"
+  },
+  {
+    "name": "东莞",
+    "translate": "동관",
+    "cityCode": "441900"
+  },
+  {
+    "name": "东营",
+    "translate": "동영시",
+    "cityCode": "370500"
+  },
+  {
+    "name": "鄂尔多斯",
+    "translate": "어얼두시",
+    "cityCode": "150600"
+  },
+  {
+    "name": "鄂州",
+    "translate": "어주",
+    "cityCode": "420700"
+  },
+  {
+    "name": "恩施",
+    "translate": "은시토자족묘족자치주",
+    "cityCode": "422800"
+  },
+  {
+    "name": "防城港",
+    "translate": "방성강",
+    "cityCode": "450600"
+  },
+  {
+    "name": "佛山",
+    "translate": "포산",
+    "cityCode": "440600"
+  },
+  {
+    "name": "福州",
+    "translate": "부저시",
+    "cityCode": "350100"
+  },
+  {
+    "name": "抚顺",
+    "translate": "부선",
+    "cityCode": "210400"
+  },
+  {
+    "name": "抚州",
+    "translate": "부주시",
+    "cityCode": "361000"
+  },
+  {
+    "name": "阜新",
+    "translate": "부신",
+    "cityCode": "210900"
+  },
+  {
+    "name": "阜阳",
+    "translate": "부양시",
+    "cityCode": "341200"
+  },
+  {
+    "name": "甘南",
+    "translate": "감난종족자치주",
+    "cityCode": "230225"
+  },
+  {
+    "name": "甘孜",
+    "translate": "감자종족자치주",
+    "cityCode": "513300"
+  },
+  {
+    "name": "赣州",
+    "translate": "간저우시",
+    "cityCode": "360700"
+  },
+  {
+    "name": "固原",
+    "translate": "고원시",
+    "cityCode": "640400"
+  },
+  {
+    "name": "广安",
+    "translate": "광안",
+    "cityCode": "511600"
+  },
+  {
+    "name": "广元",
+    "translate": "광원",
+    "cityCode": "510800"
+  },
+  {
+    "name": "广州",
+    "translate": "광저우",
+    "cityCode": "440100"
+  },
+  {
+    "name": "贵港",
+    "translate": "귀강",
+    "cityCode": "450800"
+  },
+  {
+    "name": "贵阳",
+    "translate": "금양시",
+    "cityCode": "520100"
+  },
+  {
+    "name": "桂林",
+    "translate": "계림",
+    "cityCode": "450300"
+  },
+  {
+    "name": "果洛",
+    "translate": "과락종족자치주",
+    "cityCode": "632600"
+  },
+  {
+    "name": "哈尔滨",
+    "translate": "하얼빈",
+    "cityCode": "230100"
+  },
+  {
+    "name": "哈密",
+    "translate": "하밍시",
+    "cityCode": "650500"
+  },
+  {
+    "name": "海北",
+    "translate": "해백종족자치주",
+    "cityCode": "632200"
+  },
+  {
+    "name": "海东",
+    "translate": "해동시",
+    "cityCode": "630200"
+  },
+  {
+    "name": "海口",
+    "translate": "해구",
+    "cityCode": "460100"
+  },
+  {
+    "name": "海南",
+    "translate": "해난종족자치주",
+    "cityCode": "150303"
+  },
+  {
+    "name": "海西",
+    "translate": "해서몽고족종족자치주",
+    "cityCode": "632800"
+  },
+  {
+    "name": "邯郸",
+    "translate": "한단",
+    "cityCode": "130400"
+  },
+  {
+    "name": "汉中",
+    "translate": "한중시",
+    "cityCode": "610700"
+  },
+  {
+    "name": "杭州",
+    "translate": "항주",
+    "cityCode": "330100"
+  },
+  {
+    "name": "合肥",
+    "translate": "합포",
+    "cityCode": "340100"
+  },
+  {
+    "name": "和田",
+    "translate": "화덴 지구",
+    "cityCode": "653200"
+  },
+  {
+    "name": "河池",
+    "translate": "하칭",
+    "cityCode": "451200"
+  },
+  {
+    "name": "河源",
+    "translate": "하원",
+    "cityCode": "441600"
+  },
+  {
+    "name": "菏泽",
+    "translate": "하체시",
+    "cityCode": "371700"
+  },
+  {
+    "name": "贺州",
+    "translate": "하주",
+    "cityCode": "451100"
+  },
+  {
+    "name": "鹤壁",
+    "translate": "합벽",
+    "cityCode": "410600"
+  },
+  {
+    "name": "鹤岗",
+    "translate": "호강",
+    "cityCode": "230400"
+  },
+  {
+    "name": "黑河",
+    "translate": "흑하",
+    "cityCode": "231100"
+  },
+  {
+    "name": "衡水",
+    "translate": "형수",
+    "cityCode": "131100"
+  },
+  {
+    "name": "衡阳",
+    "translate": "형양",
+    "cityCode": "430400"
+  },
+  {
+    "name": "红河",
+    "translate": "홍하니족이족자치주",
+    "cityCode": "532500"
+  },
+  {
+    "name": "呼和浩特",
+    "translate": "후호호테",
+    "cityCode": "150100"
+  },
+  {
+    "name": "呼伦贝尔",
+    "translate": "후룬베이르",
+    "cityCode": "150700"
+  },
+  {
+    "name": "湖州",
+    "translate": "호주",
+    "cityCode": "330500"
+  },
+  {
+    "name": "葫芦岛",
+    "translate": "호로도",
+    "cityCode": "211400"
+  },
+  {
+    "name": "怀化",
+    "translate": "화화",
+    "cityCode": "431200"
+  },
+  {
+    "name": "淮安",
+    "translate": "회안",
+    "cityCode": "320800"
+  },
+  {
+    "name": "淮北",
+    "translate": "회북",
+    "cityCode": "340600"
+  },
+  {
+    "name": "淮南",
+    "translate": "회난",
+    "cityCode": "340400"
+  },
+  {
+    "name": "黄冈",
+    "translate": "황강",
+    "cityCode": "421100"
+  },
+  {
+    "name": "黄南",
+    "translate": "황난종족자치주",
+    "cityCode": "632300"
+  },
+  {
+    "name": "黄山",
+    "translate": "황산시",
+    "cityCode": "341000"
+  },
+  {
+    "name": "黄石",
+    "translate": "황석",
+    "cityCode": "420200"
+  },
+  {
+    "name": "惠州",
+    "translate": "혜주",
+    "cityCode": "441300"
+  },
+  {
+    "name": "鸡西",
+    "translate": "계시",
+    "cityCode": "230300"
+  },
+  {
+    "name": "吉安",
+    "translate": "길안시",
+    "cityCode": "360800"
+  },
+  {
+    "name": "吉林",
+    "translate": "길림",
+    "cityCode": "220000"
+  },
+  {
+    "name": "济南",
+    "translate": "기남시",
+    "cityCode": "370100"
+  },
+  {
+    "name": "济宁",
+    "translate": "기녕시",
+    "cityCode": "370800"
+  },
+  {
+    "name": "佳木斯",
+    "translate": "가목수",
+    "cityCode": "230800"
+  },
+  {
+    "name": "嘉兴",
+    "translate": "가흥",
+    "cityCode": "330400"
+  },
+  {
+    "name": "嘉峪关",
+    "translate": "가위관시",
+    "cityCode": "620200"
+  },
+  {
+    "name": "江门",
+    "translate": "강문",
+    "cityCode": "440700"
+  },
+  {
+    "name": "焦作",
+    "translate": "쟈오종",
+    "cityCode": "410800"
+  },
+  {
+    "name": "揭阳",
+    "translate": "갈양",
+    "cityCode": "445200"
+  },
+  {
+    "name": "金昌",
+    "translate": "금창시",
+    "cityCode": "620300"
+  },
+  {
+    "name": "金华",
+    "translate": "금화",
+    "cityCode": "330700"
+  },
+  {
+    "name": "锦州",
+    "translate": "금주",
+    "cityCode": "210700"
+  },
+  {
+    "name": "晋城",
+    "translate": "진성",
+    "cityCode": "140500"
+  },
+  {
+    "name": "晋中",
+    "translate": "진중",
+    "cityCode": "140700"
+  },
+  {
+    "name": "荆门",
+    "translate": "경문",
+    "cityCode": "420800"
+  },
+  {
+    "name": "荆州",
+    "translate": "경주",
+    "cityCode": "421000"
+  },
+  {
+    "name": "景德镇",
+    "translate": "경덕진시",
+    "cityCode": "360200"
+  },
+  {
+    "name": "九江",
+    "translate": "구강시",
+    "cityCode": "360400"
+  },
+  {
+    "name": "酒泉",
+    "translate": "주천시",
+    "cityCode": "620900"
+  },
+  {
+    "name": "喀什",
+    "translate": "카시 지구",
+    "cityCode": "653100"
+  },
+  {
+    "name": "开封",
+    "translate": "개풍시",
+    "cityCode": "410200"
+  },
+  {
+    "name": "克拉玛依",
+    "translate": "케람아이시",
+    "cityCode": "650200"
+  },
+  {
+    "name": "克孜勒苏柯尔克孜",
+    "translate": "키즐레수큐르크즈자트시",
+    "cityCode": "653000"
+  },
+  {
+    "name": "昆明",
+    "translate": "쿤밍시",
+    "cityCode": "530100"
+  },
+  {
+    "name": "拉萨",
+    "translate": "라사시",
+    "cityCode": "540100"
+  },
+  {
+    "name": "来宾",
+    "translate": "랴빈",
+    "cityCode": "451300"
+  },
+  {
+    "name": "兰州",
+    "translate": "난조시",
+    "cityCode": "620100"
+  },
+  {
+    "name": "廊坊",
+    "translate": "랑방",
+    "cityCode": "131000"
+  },
+  {
+    "name": "乐山",
+    "translate": "락산",
+    "cityCode": "511100"
+  },
+  {
+    "name": "丽江",
+    "translate": "리장시",
+    "cityCode": "530700"
+  },
+  {
+    "name": "丽水",
+    "translate": "례수",
+    "cityCode": "331100"
+  },
+  {
+    "name": "连云港",
+    "translate": "연운강",
+    "cityCode": "320700"
+  },
+  {
+    "name": "凉山",
+    "translate": "냉산이족자치주",
+    "cityCode": "513400"
+  },
+  {
+    "name": "辽阳",
+    "translate": "루양",
+    "cityCode": "211000"
+  },
+  {
+    "name": "辽源",
+    "translate": "료원",
+    "cityCode": "220400"
+  },
+  {
+    "name": "聊城",
+    "translate": "루어성시",
+    "cityCode": "371500"
+  },
+  {
+    "name": "林芝",
+    "translate": "림치시",
+    "cityCode": "540400"
+  },
+  {
+    "name": "临沧",
+    "translate": "린창시",
+    "cityCode": "530900"
+  },
+  {
+    "name": "临汾",
+    "translate": "림분",
+    "cityCode": "141000"
+  },
+  {
+    "name": "临夏",
+    "translate": "린샤회족자치주",
+    "cityCode": "622900"
+  },
+  {
+    "name": "临沂",
+    "translate": "린이시",
+    "cityCode": "371300"
+  },
+  {
+    "name": "柳州",
+    "translate": "류주",
+    "cityCode": "450200"
+  },
+  {
+    "name": "六安",
+    "translate": "루안시",
+    "cityCode": "341500"
+  },
+  {
+    "name": "六盘水",
+    "translate": "루펀쑤이시",
+    "cityCode": "520200"
+  },
+  {
+    "name": "龙岩",
+    "translate": "룡옌시",
+    "cityCode": "350800"
+  },
+  {
+    "name": "陇南",
+    "translate": "롱난시",
+    "cityCode": "621200"
+  },
+  {
+    "name": "娄底",
+    "translate": "루디",
+    "cityCode": "431300"
+  },
+  {
+    "name": "泸州",
+    "translate": "례주",
+    "cityCode": "510500"
+  },
+  {
+    "name": "吕梁",
+    "translate": "여량",
+    "cityCode": "141100"
+  },
+  {
+    "name": "洛阳",
+    "translate": "라오양시",
+    "cityCode": "410300"
+  },
+  {
+    "name": "漯河",
+    "translate": "라호",
+    "cityCode": "411100"
+  },
+  {
+    "name": "马鞍山",
+    "translate": "마안산",
+    "cityCode": "340500"
+  },
+  {
+    "name": "茂名",
+    "translate": "모명",
+    "cityCode": "440900"
+  },
+  {
+    "name": "眉山",
+    "translate": "미산",
+    "cityCode": "511400"
+  },
+  {
+    "name": "梅州",
+    "translate": "매주",
+    "cityCode": "441400"
+  },
+  {
+    "name": "绵阳",
+    "translate": "면양",
+    "cityCode": "510700"
+  },
+  {
+    "name": "牡丹江",
+    "translate": "모단장",
+    "cityCode": "231000"
+  },
+  {
+    "name": "那曲",
+    "translate": "나축시",
+    "cityCode": "540600"
+  },
+  {
+    "name": "南昌",
+    "translate": "남창시",
+    "cityCode": "360100"
+  },
+  {
+    "name": "南充",
+    "translate": "남촅",
+    "cityCode": "511300"
+  },
+  {
+    "name": "南京",
+    "translate": "남경",
+    "cityCode": "320100"
+  },
+  {
+    "name": "南宁",
+    "translate": "남녕",
+    "cityCode": "450100"
+  },
+  {
+    "name": "南平",
+    "translate": "남평시",
+    "cityCode": "350700"
+  },
+  {
+    "name": "南通",
+    "translate": "남통",
+    "cityCode": "320600"
+  },
+  {
+    "name": "南阳",
+    "translate": "남양",
+    "cityCode": "411300"
+  },
+  {
+    "name": "内江",
+    "translate": "내강",
+    "cityCode": "511000"
+  },
+  {
+    "name": "宁波",
+    "translate": "녕보",
+    "cityCode": "330200"
+  },
+  {
+    "name": "宁德",
+    "translate": "녕덕시",
+    "cityCode": "350900"
+  },
+  {
+    "name": "怒江",
+    "translate": "노강륵족자치주",
+    "cityCode": "533300"
+  },
+  {
+    "name": "攀枝花",
+    "translate": "판지화",
+    "cityCode": "510400"
+  },
+  {
+    "name": "盘锦",
+    "translate": "반금",
+    "cityCode": "211100"
+  },
+  {
+    "name": "平顶山",
+    "translate": "평정산시",
+    "cityCode": "410400"
+  },
+  {
+    "name": "平凉",
+    "translate": "평랑시",
+    "cityCode": "620800"
+  },
+  {
+    "name": "萍乡",
+    "translate": "평흥시",
+    "cityCode": "360300"
+  },
+  {
+    "name": "莆田",
+    "translate": "부전시",
+    "cityCode": "350300"
+  },
+  {
+    "name": "濮阳",
+    "translate": "북양",
+    "cityCode": "410900"
+  },
+  {
+    "name": "普洱",
+    "translate": "푸어시",
+    "cityCode": "530800"
+  },
+  {
+    "name": "七台河",
+    "translate": "칠대하",
+    "cityCode": "230900"
+  },
+  {
+    "name": "齐齐哈尔",
+    "translate": "치치하얼루",
+    "cityCode": "230200"
+  },
+  {
+    "name": "黔东南",
+    "translate": "건동부묘족자치주",
+    "cityCode": "522600"
+  },
+  {
+    "name": "黔南",
+    "translate": "건남부의족묘족자치주",
+    "cityCode": "522700"
+  },
+  {
+    "name": "黔西南",
+    "translate": "건서부의족묘족자치주",
+    "cityCode": "522300"
+  },
+  {
+    "name": "钦州",
+    "translate": "금주",
+    "cityCode": "450700"
+  },
+  {
+    "name": "秦皇岛",
+    "translate": "칭황도",
+    "cityCode": "130300"
+  },
+  {
+    "name": "青岛",
+    "translate": "청도시",
+    "cityCode": "370200"
+  },
+  {
+    "name": "清远",
+    "translate": "청원",
+    "cityCode": "441800"
+  },
+  {
+    "name": "庆阳",
+    "translate": "경양시",
+    "cityCode": "621000"
+  },
+  {
+    "name": "曲靖",
+    "translate": "취징시",
+    "cityCode": "530300"
+  },
+  {
+    "name": "衢州",
+    "translate": "구주",
+    "cityCode": "330800"
+  },
+  {
+    "name": "泉州",
+    "translate": "취저우시",
+    "cityCode": "350500"
+  },
+  {
+    "name": "日喀则",
+    "translate": "일가체시",
+    "cityCode": "540200"
+  },
+  {
+    "name": "日照",
+    "translate": "일저시",
+    "cityCode": "371100"
+  },
+  {
+    "name": "三门峡",
+    "translate": "삼문협",
+    "cityCode": "411200"
+  },
+  {
+    "name": "三明",
+    "translate": "삼명시",
+    "cityCode": "350400"
+  },
+  {
+    "name": "三沙",
+    "translate": "삼사",
+    "cityCode": "460300"
+  },
+  {
+    "name": "三亚",
+    "translate": "삼야",
+    "cityCode": "460200"
+  },
+  {
+    "name": "厦门",
+    "translate": "아멘시",
+    "cityCode": "350200"
+  },
+  {
+    "name": "山南",
+    "translate": "산남시",
+    "cityCode": "540500"
+  },
+  {
+    "name": "汕头",
+    "translate": "산둥",
+    "cityCode": "440500"
+  },
+  {
+    "name": "汕尾",
+    "translate": "산위",
+    "cityCode": "441500"
+  },
+  {
+    "name": "商洛",
+    "translate": "상락시",
+    "cityCode": "611000"
+  },
+  {
+    "name": "商丘",
+    "translate": "상구",
+    "cityCode": "411400"
+  },
+  {
+    "name": "上海",
+    "translate": "상해",
+    "cityCode": "310000"
+  },
+  {
+    "name": "上饶",
+    "translate": "상요시",
+    "cityCode": "361100"
+  },
+  {
+    "name": "韶关",
+    "translate": "소광",
+    "cityCode": "440200"
+  },
+  {
+    "name": "邵阳",
+    "translate": "소양",
+    "cityCode": "430500"
+  },
+  {
+    "name": "绍兴",
+    "translate": "소흥",
+    "cityCode": "330600"
+  },
+  {
+    "name": "深圳",
+    "translate": "심천",
+    "cityCode": "440300"
+  },
+  {
+    "name": "沈阳",
+    "translate": "심양",
+    "cityCode": "210100"
+  },
+  {
+    "name": "十堰",
+    "translate": "십언",
+    "cityCode": "420300"
+  },
+  {
+    "name": "石家庄",
+    "translate": "석가장",
+    "cityCode": "130100"
+  },
+  {
+    "name": "石嘴山",
+    "translate": "석취산시",
+    "cityCode": "640200"
+  },
+  {
+    "name": "双鸭山",
+    "translate": "쌍약산",
+    "cityCode": "230500"
+  },
+  {
+    "name": "朔州",
+    "translate": "삭주",
+    "cityCode": "140600"
+  },
+  {
+    "name": "四平",
+    "translate": "사포",
+    "cityCode": "220300"
+  },
+  {
+    "name": "松原",
+    "translate": "송원",
+    "cityCode": "220700"
+  },
+  {
+    "name": "苏州",
+    "translate": "수주",
+    "cityCode": "320500"
+  },
+  {
+    "name": "宿迁",
+    "translate": "숙천",
+    "cityCode": "321300"
+  },
+  {
+    "name": "宿州",
+    "translate": "숙저우시",
+    "cityCode": "341300"
+  },
+  {
+    "name": "绥化",
+    "translate": "수화",
+    "cityCode": "231200"
+  },
+  {
+    "name": "随州",
+    "translate": "수주",
+    "cityCode": "421300"
+  },
+  {
+    "name": "遂宁",
+    "translate": "수능",
+    "cityCode": "510900"
+  },
+  {
+    "name": "塔城",
+    "translate": "타창 지구",
+    "cityCode": "654200"
+  },
+  {
+    "name": "台州",
+    "translate": "태주",
+    "cityCode": "331000"
+  },
+  {
+    "name": "太原",
+    "translate": "태원",
+    "cityCode": "140100"
+  },
+  {
+    "name": "泰安",
+    "translate": "태안시",
+    "cityCode": "370900"
+  },
+  {
+    "name": "泰州",
+    "translate": "태주",
+    "cityCode": "321200"
+  },
+  {
+    "name": "唐山",
+    "translate": "당산",
+    "cityCode": "130200"
+  },
+  {
+    "name": "天津",
+    "translate": "천진",
+    "cityCode": "120000"
+  },
+  {
+    "name": "天水",
+    "translate": "천수시",
+    "cityCode": "620500"
+  },
+  {
+    "name": "铁岭",
+    "translate": "철령",
+    "cityCode": "211200"
+  },
+  {
+    "name": "通化",
+    "translate": "동화",
+    "cityCode": "220500"
+  },
+  {
+    "name": "通辽",
+    "translate": "통릉",
+    "cityCode": "150500"
+  },
+  {
+    "name": "铜川",
+    "translate": "동천시",
+    "cityCode": "610200"
+  },
+  {
+    "name": "铜陵",
+    "translate": "동릉시",
+    "cityCode": "340700"
+  },
+  {
+    "name": "铜仁",
+    "translate": "동량시",
+    "cityCode": "520600"
+  },
+  {
+    "name": "吐鲁番",
+    "translate": "투루판시",
+    "cityCode": "650400"
+  },
+  {
+    "name": "威海",
+    "translate": "위해시",
+    "cityCode": "371000"
+  },
+  {
+    "name": "潍坊",
+    "translate": "위펑시",
+    "cityCode": "370700"
+  },
+  {
+    "name": "渭南",
+    "translate": "위난시",
+    "cityCode": "610500"
+  },
+  {
+    "name": "温州",
+    "translate": "온주",
+    "cityCode": "330300"
+  },
+  {
+    "name": "文山",
+    "translate": "문산장족묘족자치주",
+    "cityCode": "532600"
+  },
+  {
+    "name": "乌海",
+    "translate": "우해",
+    "cityCode": "150300"
+  },
+  {
+    "name": "乌兰察布",
+    "translate": "울란차부",
+    "cityCode": "150900"
+  },
+  {
+    "name": "乌鲁木齐",
+    "translate": "우루무치시",
+    "cityCode": "650100"
+  },
+  {
+    "name": "无锡",
+    "translate": "무슈",
+    "cityCode": "320200"
+  },
+  {
+    "name": "吴忠",
+    "translate": "오중시",
+    "cityCode": "640300"
+  },
+  {
+    "name": "芜湖",
+    "translate": "무호",
+    "cityCode": "340200"
+  },
+  {
+    "name": "梧州",
+    "translate": "오주",
+    "cityCode": "450400"
+  },
+  {
+    "name": "武汉",
+    "translate": "무한",
+    "cityCode": "420100"
+  },
+  {
+    "name": "武威",
+    "translate": "무위시",
+    "cityCode": "620600"
+  },
+  {
+    "name": "西安",
+    "translate": "서안시",
+    "cityCode": "220403"
+  },
+  {
+    "name": "西宁",
+    "translate": "서경시",
+    "cityCode": "630100"
+  },
+  {
+    "name": "西双版纳",
+    "translate": "서쌍반나다이족자치주",
+    "cityCode": "532800"
+  },
+  {
+    "name": "锡林郭勒盟",
+    "translate": "흑림각률몽",
+    "cityCode": "152500"
+  },
+  {
+    "name": "咸宁",
+    "translate": "함녕",
+    "cityCode": "421200"
+  },
+  {
+    "name": "咸阳",
+    "translate": "함양시",
+    "cityCode": "610400"
+  },
+  {
+    "name": "湘潭",
+    "translate": "상단",
+    "cityCode": "430300"
+  },
+  {
+    "name": "湘西",
+    "translate": "상서토자족묘족자치주",
+    "cityCode": "433100"
+  },
+  {
+    "name": "襄阳",
+    "translate": "상양",
+    "cityCode": "420600"
+  },
+  {
+    "name": "孝感",
+    "translate": "효한",
+    "cityCode": "420900"
+  },
+  {
+    "name": "忻州",
+    "translate": "신주",
+    "cityCode": "140900"
+  },
+  {
+    "name": "新乡",
+    "translate": "신흥",
+    "cityCode": "410700"
+  },
+  {
+    "name": "新余",
+    "translate": "신여시",
+    "cityCode": "360500"
+  },
+  {
+    "name": "信阳",
+    "translate": "신양",
+    "cityCode": "411500"
+  },
+  {
+    "name": "邢台",
+    "translate": "형태",
+    "cityCode": "130500"
+  },
+  {
+    "name": "兴安盟",
+    "translate": "흥안멩",
+    "cityCode": "152200"
+  },
+  {
+    "name": "徐州",
+    "translate": "서주",
+    "cityCode": "320300"
+  },
+  {
+    "name": "许昌",
+    "translate": "허창",
+    "cityCode": "411000"
+  },
+  {
+    "name": "宣城",
+    "translate": "선성시",
+    "cityCode": "341800"
+  },
+  {
+    "name": "雅安",
+    "translate": "아안",
+    "cityCode": "511800"
+  },
+  {
+    "name": "烟台",
+    "translate": "연태시",
+    "cityCode": "370600"
+  },
+  {
+    "name": "延安",
+    "translate": "연안시",
+    "cityCode": "610600"
+  },
+  {
+    "name": "延边",
+    "translate": "연변조선족자치주",
+    "cityCode": "222400"
+  },
+  {
+    "name": "盐城",
+    "translate": "염성",
+    "cityCode": "320900"
+  },
+  {
+    "name": "扬州",
+    "translate": "양주",
+    "cityCode": "321000"
+  },
+  {
+    "name": "阳江",
+    "translate": "양강",
+    "cityCode": "441700"
+  },
+  {
+    "name": "阳泉",
+    "translate": "양천",
+    "cityCode": "140300"
+  },
+  {
+    "name": "伊春",
+    "translate": "이춘",
+    "cityCode": "230700"
+  },
+  {
+    "name": "伊犁",
+    "translate": "이리카자키지지저시",
+    "cityCode": "654000"
+  },
+  {
+    "name": "宜宾",
+    "translate": "의빈",
+    "cityCode": "511500"
+  },
+  {
+    "name": "宜昌",
+    "translate": "의창",
+    "cityCode": "420500"
+  },
+  {
+    "name": "宜春",
+    "translate": "의춘시",
+    "cityCode": "360900"
+  },
+  {
+    "name": "益阳",
+    "translate": "익양",
+    "cityCode": "430900"
+  },
+  {
+    "name": "银川",
+    "translate": "은천시",
+    "cityCode": "640100"
+  },
+  {
+    "name": "鹰潭",
+    "translate": "응담시",
+    "cityCode": "360600"
+  },
+  {
+    "name": "营口",
+    "translate": "영구",
+    "cityCode": "210800"
+  },
+  {
+    "name": "永州",
+    "translate": "영주",
+    "cityCode": "431100"
+  },
+  {
+    "name": "榆林",
+    "translate": "율림시",
+    "cityCode": "610800"
+  },
+  {
+    "name": "玉林",
+    "translate": "옥림",
+    "cityCode": "450900"
+  },
+  {
+    "name": "玉树",
+    "translate": "옥수종족자치주",
+    "cityCode": "632700"
+  },
+  {
+    "name": "玉溪",
+    "translate": "우시시",
+    "cityCode": "530400"
+  },
+  {
+    "name": "岳阳",
+    "translate": "월양",
+    "cityCode": "430600"
+  },
+  {
+    "name": "云浮",
+    "translate": "운부",
+    "cityCode": "445300"
+  },
+  {
+    "name": "运城",
+    "translate": "운성",
+    "cityCode": "140800"
+  },
+  {
+    "name": "枣庄",
+    "translate": "조장시",
+    "cityCode": "370400"
+  },
+  {
+    "name": "湛江",
+    "translate": "잠강",
+    "cityCode": "440800"
+  },
+  {
+    "name": "张家界",
+    "translate": "장가계",
+    "cityCode": "430800"
+  },
+  {
+    "name": "张家口",
+    "translate": "장가구",
+    "cityCode": "130700"
+  },
+  {
+    "name": "张掖",
+    "translate": "장여시",
+    "cityCode": "620700"
+  },
+  {
+    "name": "漳州",
+    "translate": "장저우시",
+    "cityCode": "350600"
+  },
+  {
+    "name": "长春",
+    "translate": "장춘",
+    "cityCode": "220100"
+  },
+  {
+    "name": "长沙",
+    "translate": "장사",
+    "cityCode": "430100"
+  },
+  {
+    "name": "长治",
+    "translate": "장지",
+    "cityCode": "140400"
+  },
+  {
+    "name": "昭通",
+    "translate": "조퉁시",
+    "cityCode": "530600"
+  },
+  {
+    "name": "肇庆",
+    "translate": "조칭",
+    "cityCode": "441200"
+  },
+  {
+    "name": "镇江",
+    "translate": "진강",
+    "cityCode": "321100"
+  },
+  {
+    "name": "郑州",
+    "translate": "정저우시",
+    "cityCode": "410100"
+  },
+  {
+    "name": "中山",
+    "translate": "중산",
+    "cityCode": "210202"
+  },
+  {
+    "name": "中卫",
+    "translate": "중외시",
+    "cityCode": "640500"
+  },
+  {
+    "name": "重庆",
+    "translate": "충칭",
+    "cityCode": "500000"
+  },
+  {
+    "name": "舟山",
+    "translate": "주산",
+    "cityCode": "330900"
+  },
+  {
+    "name": "周口",
+    "translate": "주강",
+    "cityCode": "411600"
+  },
+  {
+    "name": "株洲",
+    "translate": "주저우",
+    "cityCode": "430200"
+  },
+  {
+    "name": "珠海",
+    "translate": "주하이",
+    "cityCode": "440400"
+  },
+  {
+    "name": "驻马店",
+    "translate": "주마저우",
+    "cityCode": "411700"
+  },
+  {
+    "name": "资阳",
+    "translate": "자양",
+    "cityCode": "430902"
+  },
+  {
+    "name": "淄博",
+    "translate": "자보시",
+    "cityCode": "370300"
+  },
+  {
+    "name": "自贡",
+    "translate": "자공",
+    "cityCode": "510300"
+  },
+  {
+    "name": "遵义",
+    "translate": "존이시",
+    "cityCode": "520300"
+  }
+]

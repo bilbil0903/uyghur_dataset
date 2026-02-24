@@ -1,0 +1,69 @@
+/*
+Author:munglan
+Waqit:2014/01/11 15:40
+*/
+html, body, div, span, applet, object, iframe,h1, h2, h3, h4, h5, h6,
+p, blockquote, pre,a, abbr, acronym, address, big, cite, code,del, dfn, em, 
+img, ins, kbd, q, s, samp,small, strike, strong, sub, sup, tt, var,b, u, i, center,
+dl, dt, dd, ol, ul, li,fieldset, form, label, legend,table, caption, 
+tbody, tfoot, thead, tr, th, td,article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, menu, nav, output,
+ruby, section, summary,time, mark, audio, video {
+margin: 0;padding: 0;border: 0;font-size: 100%;font: inherit;vertical-align: baseline;
+}
+fieldset,img {border: 0;}
+ul,ol,li{list-style:none}
+body{background:#f4f3f3;font-family: 'UKIJ Tuz Tom';src: url('file:///android_asset/fonts/UKIJTuT.ttf');direction:rtl;}
+input,select,textarea{font-family: 'UKIJ Tuz Tom';}
+
+a:link,a:visited,a:active{text-decoration:none;background:transparent}
+a:hover{text-decoration:underline}
+
+.dir_rtl{direction:rtl;}
+.fs10{font-size:10px;}
+.fs12{font-size:12px}
+.fs13{font-size:13px}
+.fs14{font-size:14px}
+.fs15{font-size:16px}
+.fs16{font-size:16px}
+
+.mrg5 {margin:5px;}
+.mrg10{margin:10px;}
+.mrg15{margin:15px;}
+.mrg20{margin:20px;}
+
+.mrgt_5{margin-top:5px;}
+.mrgt_10{margin-top:10px;}
+.mrgt_15{margin-top:15px;}
+.mrgt_20{margin-top:20px;}
+
+.mrgr_5{margin-right:5px;}
+.mrgr_10{margin-right:10px;}
+.mrgr_15{margin-right:15px;}
+.mrgr_20{margin-right:20px;}
+
+.mrgb_5{margin-bottom:5px;}
+.mrgb_10{margin-bottom:10px;}
+.mrgb_15{margin-bottom:15px;}
+.mrgb_20{margin-bottom:20px;}
+
+.mrgl_5{margin-left:5px;}
+.mrgl_10{margin-left:10px;}
+.mrgl_15{margin-left:15px;}
+.mrgl_20{margin-left:20px;}
+
+.cf:before, .cf:after {
+    content:"";
+    display:table;
+}
+.cf:after {
+    clear:both;
+}
+.cf {
+    zoom:1;
+}
+
+.mawzu1{font-weight:bold;font-size:1.4em;margin:1.2em 0;}
+.mezmun{direction:rtl;line-height:1.8em;font-size:1.2em;text-align: justify;padding:0 10px;}
+.qizil{color:#f00;}
+img{margin:15px 0;width:100%}

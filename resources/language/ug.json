@@ -1,0 +1,127 @@
+[
+  {
+    "name": "新疆",
+    "translate": "شىنجاڭ",
+    "cityCode": "650000"
+  },
+  {
+    "name": "乌鲁木齐",
+    "translate": "ئۈرۈمچى",
+    "cityCode": "650100"
+  },
+  {
+    "name": "克拉玛依",
+    "translate": "قاراماي",
+    "cityCode": "650200"
+  },
+  {
+    "name": "吐鲁番",
+    "translate": "تۇرپان",
+    "cityCode": "650400"
+  },
+  {
+    "name": "哈密",
+    "translate": "قۇمۇل",
+    "cityCode": "650500"
+  },
+  {
+    "name": "昌吉",
+    "translate": "سانجى",
+    "cityCode": "652300"
+  },
+  {
+    "name": "博尔塔拉",
+    "translate": "بورتالا",
+    "cityCode": "652700"
+  },
+  {
+    "name": "巴音郭楞蒙古自治州",
+    "translate": "بايىنغولىن موڭغۇل ئاپتونوم ئوبلاستى",
+    "cityCode": "652800"
+  },
+  {
+    "name": "阿克苏",
+    "translate": "ئاقسۇ",
+    "cityCode": "652900"
+  },
+  {
+    "name": "克孜勒苏柯尔克孜州",
+    "translate": "قىزىلسۇ قىرغىز ئاپتونوم ئوبلاستى",
+    "cityCode": "653000"
+  },
+  {
+    "name": "喀什",
+    "translate": "قەشقەر",
+    "cityCode": "653100"
+  },
+  {
+    "name": "和田",
+    "translate": "خوتەن",
+    "cityCode": "653200"
+  },
+  {
+    "name": "伊犁哈萨克自治州",
+    "translate": "ئىلى قازاق ئاپتونوم ئوبلاستى",
+    "cityCode": "654000"
+  },
+  {
+    "name": "塔城",
+    "translate": "چۆچەك",
+    "cityCode": "654200"
+  },
+  {
+    "name": "阿勒泰",
+    "translate": "ئالتاي",
+    "cityCode": "654300"
+  },
+  {
+    "name": "石河子",
+    "translate": "شىخەنزە",
+    "cityCode": "659001"
+  },
+  {
+    "name": "阿拉尔",
+    "translate": "ئارال",
+    "cityCode": "659002"
+  },
+  {
+    "name": "图木舒克",
+    "translate": "تۇمشۇق",
+    "cityCode": "659003"
+  },
+  {
+    "name": "五家渠",
+    "translate": "ۋۇجياچۈ",
+    "cityCode": "659004"
+  },
+  {
+    "name": "北屯",
+    "translate": "بەيتۈن",
+    "cityCode": "659005"
+  },
+  {
+    "name": "铁门关",
+    "translate": "باشئەگىم",
+    "cityCode": "659006"
+  },
+  {
+    "name": "双河",
+    "translate": "قوشئۆگۈز",
+    "cityCode": "659007"
+  },
+  {
+    "name": "可克达拉",
+    "translate": "كۆكدالا",
+    "cityCode": "659008"
+  },
+  {
+    "name": "昆玉",
+    "translate": "قۇرۇمقاش",
+    "cityCode": "659009"
+  },
+  {
+    "name": "胡杨河",
+    "translate": "ئېقىنتال",
+    "cityCode": "659010"
+  }
+]

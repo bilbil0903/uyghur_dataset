@@ -1,0 +1,1 @@
+ALTER TABLE t_draft ADD COLUMN `content_list` TEXT;

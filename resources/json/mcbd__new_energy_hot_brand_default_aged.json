@@ -1,0 +1,74 @@
+[
+  {
+    "articleId": 626954,
+    "country": "中国",
+    "firstLetter": "B",
+    "homeUrl": "http://www.bydauto.com.cn",
+    "id": 15,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0609/06/752bf9d4f4504783b876aea0e4e40647.jpg!160x160",
+    "name": "比亚迪"
+  },
+  {
+    "articleId": 174851,
+    "country": "美国",
+    "firstLetter": "T",
+    "homeUrl": "http://www.teslamotors.com/zh_CN/",
+    "id": 119,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1128/10/ce30030038394952b0cdc8a666266d08.jpg!160x160",
+    "name": "特斯拉"
+  },
+  {
+    "articleId": 174856,
+    "country": "中国",
+    "firstLetter": "W",
+    "homeUrl": "http://www.sgmw.com.cn/",
+    "id": 124,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0609/06/763cfa83ad2042e9b28b7442e2a2b9ec.jpg!160x160",
+    "name": "五菱汽车"
+  },
+  {
+    "articleId": 626957,
+    "country": "德国",
+    "firstLetter": "B",
+    "homeUrl": "http://www.mercedes-benz.com.cn",
+    "id": 12,
+    "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/152cae1db3024024ba42c83e5eace56a_160X160.png!160x160",
+    "name": "奔驰"
+  },
+  {
+    "articleId": 174755,
+    "country": "德国",
+    "firstLetter": "D",
+    "homeUrl": "http://www.vw.com.cn/",
+    "id": 26,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0514/10/c70487df419d4120bc0a20789c3251c0.jpg!160x160",
+    "name": "大众"
+  },
+  {
+    "articleId": 174750,
+    "country": "中国",
+    "firstLetter": "C",
+    "homeUrl": "http://www.changan.com.cn",
+    "id": 21,
+    "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/c46987d00fee4369a9977ff51ee39704_160X160.png!160x160",
+    "name": "长安"
+  },
+  {
+    "articleId": 0,
+    "country": "中国",
+    "firstLetter": "O",
+    "homeUrl": "http://www.oraev.com/",
+    "id": 345,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1126/18/690dcba552324f91b109eadaed9b1916.jpg!160x160",
+    "name": "欧拉"
+  },
+  {
+    "articleId": 0,
+    "country": "中国",
+    "firstLetter": "L",
+    "homeUrl": "https://www.lixiang.com/",
+    "id": 359,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1019/14/232263ef39e6417fa12d1847d2a6389c.jpg!160x160",
+    "name": "理想"
+  }
+]

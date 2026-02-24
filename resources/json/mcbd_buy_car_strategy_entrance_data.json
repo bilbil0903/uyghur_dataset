@@ -1,0 +1,152 @@
+{
+  "5": [
+    {
+      "title": "用途选车",
+      "type": "0",
+      "value": "http://car.nav.mucang.cn/category-recommend-list",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_gexingtuijian.png"
+    },
+    {
+      "title": "情景选车",
+      "type": "0",
+      "value": "http://car.nav.mucang.cn/scene-select-car",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_qingjingxuanche.png"
+    },
+    {
+      "title": "热销排行",
+      "type": "0",
+      "value": "http://car.nav.mucang.cn/hot-sale-list",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_rexiaopaihang.png"
+    },
+    {
+      "title": "新车上市",
+      "type": "0",
+      "value": "http://car.nav.mucang.cn/car/new-arrival",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_xincheshangshi.png"
+    }
+  ],
+  "6": [
+    {
+      "title": "车型对比",
+      "type": "0",
+      "value": "",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_chexingduibi.png"
+    },
+    {
+      "title": "帮选车",
+      "type": "0",
+      "value": "http://saturn.nav.mucang.cn/tag/detail?tagId=244",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_bangxuanche.png"
+    },
+    {
+      "title": "条件选车",
+      "type": "0",
+      "value": "",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_tiaojianxuanche.png"
+    },
+    {
+      "title": "超级试驾",
+      "type": "0",
+      "value": "http://toutiao.nav.mucang.cn/weMedia/detail?weMediaId=162&incomingType=homePage",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_chaojishijia.png"
+    }
+  ],
+  "7": [
+    {
+      "title": "降价优惠",
+      "type": "0",
+      "value": "http://car.nav.mucang.cn/decline-list",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_jiangjiayouhui.png"
+    },
+    {
+      "title": "购车计算器",
+      "type": "0",
+      "value": "http://car.nav.mucang.cn/calculator",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_gouchejisuan.png"
+    },
+    {
+      "title": "价格导购",
+      "type": "0",
+      "value": "http://toutiao.nav.mucang.cn/buy_guide_channel?guide_type=price_buy_guide",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_tuangoutemai.png"
+    },
+    {
+      "title": "购车券",
+      "type": "0",
+      "value": "https://web-app.kakamobi.cn/b0ab9e3e4fb15a9000be66dc7789b47e",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_xianjinquan.png"
+    }
+  ],
+  "8": [
+    {
+      "title": "购车计算器",
+      "type": "0",
+      "value": "http://car.nav.mucang.cn/calculator",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_gouchejisuan.png"
+    },
+    {
+      "title": "提车作业",
+      "type": "0",
+      "value": "http://saturn.nav.mucang.cn/tag/detail?tagId=299",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_tichezuoye.png"
+    },
+    {
+      "title": "保险知识",
+      "type": "0",
+      "value": "http://toutiao.nav.mucang.cn/weMedia/detail?weMediaId=338&incomingType=homePage",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_baoxianzhishi.png"
+    },
+    {
+      "title": "新手上路",
+      "type": "0",
+      "value": "http://toutiao.nav.mucang.cn/weMedia/detail?weMediaId=241&incomingType=homePage",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_xinshoushanglu.png"
+    }
+  ],
+  "9": [
+    {
+      "title": "用车养车",
+      "type": "0",
+      "value": "http://saturn.nav.mucang.cn/tag/detail?tagId=34197",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_yongcheyangche.png"
+    },
+    {
+      "title": "事故处理",
+      "type": "0",
+      "value": "http://toutiao.nav.mucang.cn/weMedia/detail?weMediaId=339&incomingType=homePage",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_shiguchuli.png"
+    },
+    {
+      "title": "交通违章",
+      "type": "0",
+      "value": "http://toutiao.nav.mucang.cn/weMedia/detail?weMediaId=340&incomingType=homePage",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_jiaotongweigui.png"
+    },
+    {
+      "title": "狼族自驾",
+      "type": "0",
+      "value": "http://saturn.nav.mucang.cn/tag/detail?tagId=310",
+      "iconUrl": "",
+      "localIconUrl": "mcbd__gouchegonglve_langzuzijia.png"
+    }
+  ]
+}

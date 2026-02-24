@@ -1,0 +1,1 @@
+ALTER TABLE t_draft ADD COLUMN `host_reply` TEXT DEFAULT NULL;

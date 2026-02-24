@@ -1,0 +1,288 @@
+{
+  "0-0": [
+    {
+      "title": "5-8万",
+      "value": "minPrice=50000&maxPrice=80000"
+    },
+    {
+      "title": "8-10万",
+      "value": "minPrice=80000&maxPrice=100000"
+    },
+    {
+      "title": "10-15万",
+      "value": "minPrice=100000&maxPrice=150000"
+    },
+    {
+      "title": "小型车",
+      "value": "levelList=a0"
+    },
+    {
+      "title": "紧凑型车",
+      "value": "levelList=a"
+    }
+  ],
+  "0-5": [
+    {
+      "title": "5万以下",
+      "value": "maxPrice=50000"
+    },
+    {
+      "title": "5-8万",
+      "value": "minPrice=50000&maxPrice=80000"
+    },
+    {
+      "title": "8-10万",
+      "value": "minPrice=80000&maxPrice=100000"
+    },
+    {
+      "title": "小型车",
+      "value": "levelList=a0"
+    },
+    {
+      "title": "紧凑型车",
+      "value": "levelList=a"
+    }
+  ],
+  "5-8": [
+    {
+      "title": "5万以下",
+      "value": "maxPrice=50000"
+    },
+    {
+      "title": "5-8万",
+      "value": "minPrice=50000&maxPrice=80000"
+    },
+    {
+      "title": "8-10万",
+      "value": "minPrice=80000&maxPrice=100000"
+    },
+    {
+      "title": "小型车",
+      "value": "levelList=a0"
+    },
+    {
+      "title": "紧凑型车",
+      "value": "levelList=a"
+    }
+  ],
+  "8-10": [
+    {
+      "title": "5-8万",
+      "value": "minPrice=50000&maxPrice=80000"
+    },
+    {
+      "title": "8-10万",
+      "value": "minPrice=80000&maxPrice=100000"
+    },
+    {
+      "title": "10-15万",
+      "value": "minPrice=100000&maxPrice=150000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "紧凑型车",
+      "value": "levelList=a"
+    }
+  ],
+  "10-15": [
+    {
+      "title": "8-10万",
+      "value": "minPrice=80000&maxPrice=100000"
+    },
+    {
+      "title": "10-15万",
+      "value": "minPrice=100000&maxPrice=150000"
+    },
+    {
+      "title": "15-20万",
+      "value": "minPrice=150000&maxPrice=200000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "中型车",
+      "value": "levelList=b"
+    }
+  ],
+  "15-20": [
+    {
+      "title": "10-15万",
+      "value": "minPrice=100000&maxPrice=150000"
+    },
+    {
+      "title": "15-20万",
+      "value": "minPrice=150000&maxPrice=200000"
+    },
+    {
+      "title": "20-25万",
+      "value": "minPrice=200000&maxPrice=250000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "中型车",
+      "value": "levelList=b"
+    }
+  ],
+  "20-25": [
+    {
+      "title": "15-20万",
+      "value": "minPrice=150000&maxPrice=200000"
+    },
+    {
+      "title": "20-25万",
+      "value": "minPrice=200000&maxPrice=250000"
+    },
+    {
+      "title": "25-35万",
+      "value": "minPrice=250000&maxPrice=350000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "中型车",
+      "value": "levelList=b"
+    }
+  ],
+  "25-35": [
+    {
+      "title": "20-25万",
+      "value": "minPrice=200000&maxPrice=250000"
+    },
+    {
+      "title": "25-35万",
+      "value": "minPrice=250000&maxPrice=350000"
+    },
+    {
+      "title": "35-50万",
+      "value": "minPrice=350000&maxPrice=500000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "中大型车",
+      "value": "levelList=c"
+    }
+  ],
+  "35-50": [
+    {
+      "title": "25-35万",
+      "value": "minPrice=250000&maxPrice=350000"
+    },
+    {
+      "title": "35-50万",
+      "value": "minPrice=350000&maxPrice=500000"
+    },
+    {
+      "title": "50-70万",
+      "value": "minPrice=500000&maxPrice=700000"
+    },
+    {
+      "title": "中大型车",
+      "value": "levelList=c"
+    },
+    {
+      "title": "大型车",
+      "value": "levelList=d"
+    }
+  ],
+  "50-70": [
+    {
+      "title": "35-50万",
+      "value": "minPrice=350000&maxPrice=500000"
+    },
+    {
+      "title": "50-70万",
+      "value": "minPrice=500000&maxPrice=700000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "大型车",
+      "value": "levelList=d"
+    },
+    {
+      "title": "跑车",
+      "value": "levelList=s"
+    }
+  ],
+  "70-100": [
+    {
+      "title": "50-70万",
+      "value": "minPrice=500000&maxPrice=700000"
+    },
+    {
+      "title": "70万以上",
+      "value": "minPrice=700000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "大型车",
+      "value": "levelList=d"
+    },
+    {
+      "title": "跑车",
+      "value": "levelList=s"
+    }
+  ],
+  "100-150": [
+    {
+      "title": "50-70万",
+      "value": "minPrice=500000&maxPrice=700000"
+    },
+    {
+      "title": "70万以上",
+      "value": "minPrice=700000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "大型车",
+      "value": "levelList=d"
+    },
+    {
+      "title": "跑车",
+      "value": "levelList=s"
+    }
+  ],
+  "150-0": [
+    {
+      "title": "50-70万",
+      "value": "minPrice=500000&maxPrice=700000"
+    },
+    {
+      "title": "70万以上",
+      "value": "minPrice=700000"
+    },
+    {
+      "title": "SUV",
+      "value": "levelList=otherSUV"
+    },
+    {
+      "title": "大型车",
+      "value": "levelList=d"
+    },
+    {
+      "title": "跑车",
+      "value": "levelList=s"
+    }
+  ]
+}

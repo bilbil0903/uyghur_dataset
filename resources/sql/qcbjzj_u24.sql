@@ -1,0 +1,1 @@
+ALTER TABLE "t_order" ADD COLUMN "order_source" INTEGER DEFAULT 0;

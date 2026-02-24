@@ -1,0 +1,34 @@
+[
+  {
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?maxPrice=80000&fuelTypeList=dd,chd,zcs",
+    "name": "8万以下"
+  },
+  {
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?minPrice=80000&maxPrice=100000&fuelTypeList=dd,chd,zcs",
+    "name": "8-10万"
+  },
+  {
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?minPrice=100000&maxPrice=150000&fuelTypeList=dd,chd,zcs",
+    "name": "10-15万"
+  },
+  {
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?minPrice=150000&maxPrice=250000&fuelTypeList=dd,chd,zcs",
+    "name": "15-25万"
+  },
+  {
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?fuelTypeList=dd",
+    "name": "纯电动"
+  },
+  {
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?fuelTypeList=chd",
+    "name": "插电混合"
+  },
+  {
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?factoryTypeList=self&fuelTypeList=dd,chd,zcs",
+    "name": "国产"
+  },
+  {
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?fuelTypeList=dd,chd,zcs",
+    "name": "更多条件"
+  }
+]

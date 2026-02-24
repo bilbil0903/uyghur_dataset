@@ -1,0 +1,1 @@
+ALTER TABLE t_ad_log ADD COLUMN stack text default null

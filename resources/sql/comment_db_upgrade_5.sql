@@ -1,0 +1,1 @@
+ALTER TABLE `t_comment_send_post` ADD COLUMN `more_comments` TEXT;

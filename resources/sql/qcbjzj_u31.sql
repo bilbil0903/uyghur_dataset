@@ -1,0 +1,2 @@
+ALTER TABLE "t_history" ADD COLUMN "can_pk" INTEGER DEFAULT 0;
+ALTER TABLE "t_favorite" ADD COLUMN "can_pk" INTEGER DEFAULT 0;

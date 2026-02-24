@@ -1,0 +1,1 @@
+CREATE TABLE if not exists t_ad_item(_id integer primary key autoincrement,space_id integer,advert_id integer,click_time integer);

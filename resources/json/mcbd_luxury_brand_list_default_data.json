@@ -1,0 +1,519 @@
+[
+  {
+    "brandList": [
+      {
+        "articleId": 174732,
+        "country": "德国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.audi.cn/",
+        "id": 3,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/12/bffe02ef7a144da7824ce5beba0215f6_160X160.png!160x160",
+        "name": "奥迪"
+      },
+      {
+        "articleId": 554823,
+        "country": "英国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.astonmartin.com/zh",
+        "id": 2,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/12/02a521ac9fc84676b6c1413e75890f22_160X160.png!160x160",
+        "name": "阿斯顿·马丁"
+      },
+      {
+        "articleId": 626958,
+        "country": "意大利",
+        "firstLetter": "A",
+        "homeUrl": "http://www.alfaromeo.com/",
+        "id": 1,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1128/17/dbde4c9fca374a7ab8b43cb58af27ba8.jpg!160x160",
+        "name": "阿尔法·罗密欧"
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "A",
+        "homeUrl": "",
+        "id": 531,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0505/05/ea5a7dd2a0a342c491355defbd7e3ab9.jpg!160x160",
+        "name": "APEX"
+      },
+      {
+        "articleId": 174912,
+        "country": "德国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.ac-schnitzer.de/en/bmw-cars/",
+        "id": 180,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/6cc04bf70e0f4751876f5ffe35a5ae2a_160X160.png!160x160",
+        "name": "AC Schnitzer"
+      },
+      {
+        "articleId": 570368,
+        "country": "德国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.alpina-automobiles.com/de/",
+        "id": 259,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/af06d94822894aa89c1c7df5745a7582_160X160.png!160x160",
+        "name": "ALPINA"
+      },
+      {
+        "articleId": 174879,
+        "country": "德国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.abt-sportsline.de/",
+        "id": 147,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/4b6fab889b424f7ab37972f6e871c174_160X160.png!160x160",
+        "name": "ABT"
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "A",
+        "homeUrl": "",
+        "id": 540,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0624/01/50795662a5e748fa883b1a517fb2bb99.jpg!160x160",
+        "name": "AUXUN傲旋"
+      }
+    ],
+    "groupName": "A"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626957,
+        "country": "德国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.mercedes-benz.com.cn",
+        "id": 12,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/152cae1db3024024ba42c83e5eace56a_160X160.png!160x160",
+        "name": "奔驰"
+      },
+      {
+        "articleId": 174735,
+        "country": "德国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.bmw.com.cn/",
+        "id": 6,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0514/10/2e983d36e0ca434c965d63b9fcf9bed3.jpg!160x160",
+        "name": "宝马"
+      },
+      {
+        "articleId": 626956,
+        "country": "德国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.porsche.com/china/",
+        "id": 7,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/ad448c27d9dd4ee5a7b3ef11bca4075b_160X160.png!160x160",
+        "name": "保时捷"
+      },
+      {
+        "articleId": 174747,
+        "country": "英国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.china.bentleymotors.com/",
+        "id": 18,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/5b2f045b0fd040f1a74cecc014575e04_160X160.png!160x160",
+        "name": "宾利"
+      },
+      {
+        "articleId": 626953,
+        "country": "法国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.bugatti.com/en/home.html",
+        "id": 19,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/7f3a5075ace2435e87fff76196883f84_160X160.png!160x160",
+        "name": "布加迪"
+      },
+      {
+        "articleId": 174733,
+        "country": "德国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.brabus-china.com/",
+        "id": 4,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/14/817faed2631c4e33ba7475b7e5498fc5.jpg!160x160",
+        "name": "博速"
+      },
+      {
+        "articleId": 0,
+        "country": "德国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.buerstnerchina.com/",
+        "id": 328,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/11/22/10/c28872729dae4074a9044120f6c24cf1_160X160.png!160x160",
+        "name": "宾仕盾"
+      },
+      {
+        "articleId": 174881,
+        "country": "澳大利亚",
+        "firstLetter": "B",
+        "homeUrl": "http://www.bufori.com/",
+        "id": 149,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/4d19349f244f4bc08bee96429c37f7ac_160X160.png!160x160",
+        "name": "保斐利"
+      },
+      {
+        "articleId": 570369,
+        "country": "意大利",
+        "firstLetter": "B",
+        "homeUrl": "http://www.pininfarina.it/",
+        "id": 244,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/d8e172179a3e48af9e353ac169d74875_160X160.png!160x160",
+        "name": "宾尼法利纳"
+      }
+    ],
+    "groupName": "B"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626943,
+        "country": "意大利",
+        "firstLetter": "F",
+        "homeUrl": "http://www.ferrari.cn/",
+        "id": 35,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2015/04/16/15/6f883980685d447096a204b7cc6cb790_160X160.png!160x160",
+        "name": "法拉利"
+      }
+    ],
+    "groupName": "F"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "G",
+        "homeUrl": "https://www.human-horizons.com/home/hiphi",
+        "id": 397,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/1104/06/7dd77707e9a34db2827c8c6e51615c68.jpg!160x160",
+        "name": "高合汽车"
+      }
+    ],
+    "groupName": "G"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626930,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.faw-hongqi.com.cn/",
+        "id": 53,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/0413/10/e5f0e7b6f340480da2139d27abc939b8.jpg!160x160",
+        "name": "红旗"
+      },
+      {
+        "articleId": 626929,
+        "country": "美国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.hummer.com/",
+        "id": 51,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/52ff1f7250384f8089343b015790ff0a_160X160.png!160x160",
+        "name": "悍马"
+      },
+      {
+        "articleId": 174892,
+        "country": "美国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.hennesseyperformance.com/",
+        "id": 160,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/b9d4dff15b5645d8811f8150d85ddedf_160X160.png!160x160",
+        "name": "Hennessey"
+      }
+    ],
+    "groupName": "H"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "德国",
+        "firstLetter": "I",
+        "homeUrl": "http://www.imsa-tuning.de/",
+        "id": 556,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0806/06/e4003f1738214b6f828f2930c660fd40.jpg!160x160",
+        "name": "IMSA英飒"
+      }
+    ],
+    "groupName": "I"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626941,
+        "country": "英国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.jaguar.com.cn",
+        "id": 61,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/16/15ef19735adb4d8bb2f705ce3f56e924.jpg!160x160",
+        "name": "捷豹"
+      },
+      {
+        "articleId": 0,
+        "country": "韩国",
+        "firstLetter": "J",
+        "homeUrl": "https://www.genesis.com.cn/",
+        "id": 384,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/0425/06/ece8b6f2904d45bab12d055836c6e0b5.jpg!160x160",
+        "name": "捷尼赛思"
+      }
+    ],
+    "groupName": "J"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174799,
+        "country": "美国",
+        "firstLetter": "K",
+        "homeUrl": "http://www.cadillac.com.cn/",
+        "id": 70,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/15/419d2379930141d38701dba58491bf2c.jpg!160x160",
+        "name": "凯迪拉克"
+      },
+      {
+        "articleId": 174800,
+        "country": "瑞典",
+        "firstLetter": "K",
+        "homeUrl": "http://www.koenigsegg.se",
+        "id": 71,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0415/02/5e531b2d98d4483495095c77aff170d4.jpg!160x160",
+        "name": "科尼赛克"
+      },
+      {
+        "articleId": 174796,
+        "country": "德国",
+        "firstLetter": "K",
+        "homeUrl": "http://www.carlssonchina.com/",
+        "id": 67,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/15/b0002bb95a914d6c82692a13c65b639f.jpg!160x160",
+        "name": "卡尔森"
+      }
+    ],
+    "groupName": "K"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626940,
+        "country": "日本",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lexus.com.cn/cn/",
+        "id": 76,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/16/b1ea7b1d4fed48868b248e2f7f38ef7b.jpg!160x160",
+        "name": "雷克萨斯"
+      },
+      {
+        "articleId": 174804,
+        "country": "英国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.rolls-roycemotorcars.com.cn/",
+        "id": 75,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/ed7b93b0f24c461bb1bf52f036e91942_160X160.png!160x160",
+        "name": "劳斯莱斯"
+      },
+      {
+        "articleId": 609624,
+        "country": "意大利",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lamborghini.com/cn",
+        "id": 73,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/19a9d54274e141d3b8c4474b1f92daca_160X160.png!160x160",
+        "name": "兰博基尼"
+      },
+      {
+        "articleId": 174816,
+        "country": "英国",
+        "firstLetter": "L",
+        "homeUrl": "www.landrover.com.cn",
+        "id": 86,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/184b6cab7459467c8044f0952850af2c_160X160.png!160x160",
+        "name": "路虎"
+      },
+      {
+        "articleId": 174812,
+        "country": "美国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lincoln.com.cn/",
+        "id": 82,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0621/02/2c2715bdfb4645ebb1a211d76386ad5b.jpg!160x160",
+        "name": "林肯"
+      },
+      {
+        "articleId": 898399,
+        "country": "德国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lorinserchina.com.cn",
+        "id": 74,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/93251a71561e4059ba9ecec2168f8ced_160X160.png!160x160",
+        "name": "Lorinser"
+      }
+    ],
+    "groupName": "L"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174821,
+        "country": "意大利",
+        "firstLetter": "M",
+        "homeUrl": "http://www.maserati.com.cn/",
+        "id": 91,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/578de9b6ba0744f9a46e73110531eeb1_160X160.png!160x160",
+        "name": "玛莎拉蒂"
+      },
+      {
+        "articleId": 626937,
+        "country": "德国",
+        "firstLetter": "M",
+        "homeUrl": "http://www.maybach-manufaktur.com/",
+        "id": 92,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/74b1e6e9551c45da98b3015af58cf56f_160X160.png!160x160",
+        "name": "迈巴赫"
+      },
+      {
+        "articleId": 174819,
+        "country": "英国",
+        "firstLetter": "M",
+        "homeUrl": "http://www.minichina.com.cn/",
+        "id": 89,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1127/18/aa99d2d6043d47f88ab40b62788826b7.jpg!160x160",
+        "name": "MINI"
+      },
+      {
+        "articleId": 626938,
+        "country": "英国",
+        "firstLetter": "M",
+        "homeUrl": "http://cars.mclaren.cn/",
+        "id": 93,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/4167d095e5f54daf9b03cdcd1db86e7b_160X160.png!160x160",
+        "name": "迈凯伦"
+      },
+      {
+        "articleId": 0,
+        "country": "德国",
+        "firstLetter": "M",
+        "homeUrl": "http://www.mansory.com/",
+        "id": 386,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/0428/10/067ed39c36a642db8ae1c40769c070bd.jpg!160x160",
+        "name": "迈莎锐"
+      }
+    ],
+    "groupName": "M"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174826,
+        "country": "日本",
+        "firstLetter": "O",
+        "homeUrl": "http://www.acura.com.cn/",
+        "id": 96,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/11/184482ca11d449cfa3de8443e33e07be.jpg!160x160",
+        "name": "讴歌"
+      }
+    ],
+    "groupName": "O"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626935,
+        "country": "意大利",
+        "firstLetter": "P",
+        "homeUrl": "http://www.pagani.com/en/",
+        "id": 168,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/f446329f57d44a5dae4449d62c599c1c_160X160.png!160x160",
+        "name": "帕加尼"
+      },
+      {
+        "articleId": 0,
+        "country": "瑞典",
+        "firstLetter": "P",
+        "homeUrl": "https://www.polestar.com/",
+        "id": 324,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/10/18/10/377bc0ad670d42fcb7427b349f60547c_160X160.png!160x160",
+        "name": "Polestar极星"
+      }
+    ],
+    "groupName": "P"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174916,
+        "country": "美国",
+        "firstLetter": "Q",
+        "homeUrl": "http://www.g-patton.com/index.php",
+        "id": 184,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1127/17/ba13aeb6dcea4c7290c6f4ab8414f659.jpg!160x160",
+        "name": "乔治·巴顿"
+      }
+    ],
+    "groupName": "Q"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174925,
+        "country": "英国",
+        "firstLetter": "S",
+        "homeUrl": "https://www.startech.com",
+        "id": 198,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/c3f7473b290d4d20a0539bc6550b4f61_160X160.png!160x160",
+        "name": "斯达泰克"
+      }
+    ],
+    "groupName": "S"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174851,
+        "country": "美国",
+        "firstLetter": "T",
+        "homeUrl": "http://www.teslamotors.com/zh_CN/",
+        "id": 119,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0824/04/4fa2775e2e5148e2bab93cb61e83a3bd.jpg!160x160",
+        "name": "特斯拉"
+      }
+    ],
+    "groupName": "T"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174855,
+        "country": "瑞典",
+        "firstLetter": "W",
+        "homeUrl": "http://www.volvocars.com.cn/",
+        "id": 123,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2018/03/06/17/44962c581fc34695ba3f9c6e7e589038_160X160.png!160x160",
+        "name": "沃尔沃"
+      },
+      {
+        "articleId": 570673,
+        "country": "中国",
+        "firstLetter": "W",
+        "homeUrl": "http://www.nextev.com/",
+        "id": 276,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/6ec0d6453e5f413eb107907a31b4b1e9_160X160.png!160x160",
+        "name": "蔚来"
+      }
+    ],
+    "groupName": "W"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174866,
+        "country": "日本",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.infiniti.com.cn/",
+        "id": 134,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1127/15/eb754525e08542c19388486df5e7fb49.jpg!160x160",
+        "name": "英菲尼迪"
+      }
+    ],
+    "groupName": "Y"
+  }
+]

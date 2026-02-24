@@ -1,0 +1,37 @@
+[
+  {
+    "title": "配置",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__ic_serial_detail_peizhi.png"
+  },
+  {
+    "title": "降价",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__ic_serial_detail_maicheyouhui.png"
+  },
+  {
+    "title": "贷款买车",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__ic_serial_detail_daikuanmaiche.png"
+  },
+  {
+    "title": "二手车",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__chexing_ershouche.png"
+  },
+  {
+    "title": "帮您砍价",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__ic_serial_detail_bangninkanjia.png"
+  }
+]

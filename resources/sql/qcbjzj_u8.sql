@@ -1,0 +1,1 @@
+ALTER TABLE "t_compare" ADD COLUMN "price" TEXT;

@@ -1,0 +1,1 @@
+ALTER TABLE t_ad_item ADD COLUMN view_time integer

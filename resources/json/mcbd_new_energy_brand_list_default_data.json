@@ -1,0 +1,1795 @@
+[
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "A",
+        "homeUrl": "",
+        "id": 646,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/1221/05/6a1693083cde4e7da2ef2081843c20d7.jpg!160x160",
+        "name": "AITO",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174732,
+        "country": "德国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.audi.cn/",
+        "id": 3,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/12/bffe02ef7a144da7824ce5beba0215f6_160X160.png!160x160",
+        "name": "奥迪",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "A",
+        "homeUrl": "https://www.avatr.com/countdown",
+        "id": 637,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/02/da24bad66cf8428f977b7086336217d7.jpg!160x160",
+        "name": "阿维塔",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 570659,
+        "country": "中国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.arcfox.cn/",
+        "id": 237,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/11/5108f3660cad4fd2807aefa14a4312f0.jpg!160x160",
+        "name": "ARCFOX极狐",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "A",
+        "homeUrl": "",
+        "id": 651,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0105/03/5de096190cf7490f8e8efb0e0c54ae4b.jpg!160x160",
+        "name": "安徽猎豹",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174915,
+        "country": "中国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.ankai.com/",
+        "id": 183,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/02/8f418144e1cf430a80f63a49928dcddc.jpg!160x160",
+        "name": "安凯客车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "A",
+        "homeUrl": "http://www.ai-ways.com/",
+        "id": 342,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/02/b915671c914d45ee90b60e59c148b83e.jpg!160x160",
+        "name": "爱驰",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "A"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626954,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.bydauto.com.cn",
+        "id": 15,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0218/11/d8c589c6cb744a32b71d90a8562f7b26.jpg!160x160",
+        "name": "比亚迪",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174872,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.bjev.com.cn/",
+        "id": 140,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/15/dc30a82f022848c4a881c5daa0b72520.jpg!160x160",
+        "name": "北汽新能源",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626955,
+        "country": "日本",
+        "firstLetter": "B",
+        "homeUrl": "http://www.honda.com.cn/",
+        "id": 14,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0107/06/74f4f2f645aa467fbe2b1e3fa6536d7a.jpg!160x160",
+        "name": "本田",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174735,
+        "country": "德国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.bmw.com.cn/",
+        "id": 6,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0514/10/2e983d36e0ca434c965d63b9fcf9bed3.jpg!160x160",
+        "name": "宝马",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174747,
+        "country": "英国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.china.bentleymotors.com/",
+        "id": 18,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/02/db938e21274f49fab65cb152036133e8.jpg!160x160",
+        "name": "宾利",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626957,
+        "country": "德国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.mercedes-benz.com.cn",
+        "id": 12,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/152cae1db3024024ba42c83e5eace56a_160X160.png!160x160",
+        "name": "奔驰",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626956,
+        "country": "德国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.porsche.com/china/",
+        "id": 7,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/02/687fd9f83bdf4a5488871942cfdaa18f.jpg!160x160",
+        "name": "保时捷",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174742,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.faw-benteng.com/",
+        "id": 13,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/02/781d2cf417ff4dbcbb3a4a979924d6b2.jpg!160x160",
+        "name": "奔腾",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174745,
+        "country": "法国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.peugeot.com.cn/",
+        "id": 16,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0524/03/8a7425561f264301aff5f47cd19b6af3.jpg!160x160",
+        "name": "标致",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "",
+        "id": 606,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0418/06/00499747ee6345d2af33cd5bb072de9d.jpg!160x160",
+        "name": "北汽瑞翔",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174749,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.changheauto.com/",
+        "id": 20,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/c87cd002628841278dd1064d38bc45aa.jpg!160x160",
+        "name": "北汽昌河",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174843,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.baicmotorsales.com/pc/",
+        "id": 111,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/8288284edc7c427db0f7564d734e1742.jpg!160x160",
+        "name": "北京汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174746,
+        "country": "美国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.buick.com.cn/",
+        "id": 17,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0606/02/2396039c3ffe48cfa8d367e1fd24a170.jpg!160x160",
+        "name": "别克",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626925,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.baw.com.cn/home.html",
+        "id": 11,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/62b96b22cafb460a8a4925108476ba18.jpg!160x160",
+        "name": "北汽制造",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.bakauto.com.cn/",
+        "id": 573,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/1113/06/f2625c616671452c9e9d85574f035483.jpg!160x160",
+        "name": "比克汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "B",
+        "homeUrl": "http://www.boidge.com/",
+        "id": 365,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0415/03/4677556b346b4a07a3d8520ce60492c1.jpg!160x160",
+        "name": "宝骐汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "B"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "C",
+        "homeUrl": "https://www.skywellev.com/",
+        "id": 527,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/6d343386e61a4094afbd28404c25683b.jpg!160x160",
+        "name": "创维汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626924,
+        "country": "中国",
+        "firstLetter": "C",
+        "homeUrl": "http://www.changan.com.cn",
+        "id": 21,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/31bac2a283004ab3ba95bed922d0debc.jpg!160x160",
+        "name": "长安",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 898496,
+        "country": "中国",
+        "firstLetter": "C",
+        "homeUrl": "http://www.changan.com.cn",
+        "id": 22,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/06/f530df12e5b348c6807b2bf980f21868.jpg!160x160",
+        "name": "长安欧尚",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174752,
+        "country": "中国",
+        "firstLetter": "C",
+        "homeUrl": "http://www.gwm.com.cn/",
+        "id": 23,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/05/27cb5a0cc0e04493a70fb103957d30c4.jpg!160x160",
+        "name": "长城",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "C",
+        "homeUrl": "www.caky.com.cn",
+        "id": 321,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/10/09/11/9d68f2a9fdaa4f43aaf157df217a9b15_160X160.png!160x160",
+        "name": "长安跨越",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "C",
+        "homeUrl": "http://www.changan.com.cn/",
+        "id": 322,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/a76857bec6d64ffb9220e60b71b3f02b.jpg!160x160",
+        "name": "长安凯程",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174873,
+        "country": "中国",
+        "firstLetter": "C",
+        "homeUrl": "http://www.sxcgjt.com",
+        "id": 141,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/126d1a0dcf194031aa9c31e324fdbd41_160X160.png!160x160",
+        "name": "成功汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "C",
+        "homeUrl": "juzhen.cn",
+        "id": 616,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0107/06/e44cf4e752044fb2988ec74caabbe6dd.jpg!160x160",
+        "name": "橙仕",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "C"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.dayunmotor.com/",
+        "id": 406,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0114/03/c49459ce0d4e4f6fa3e0828deb2512e5.jpg!160x160",
+        "name": "大运",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174755,
+        "country": "德国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.vw.com.cn/",
+        "id": 26,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0514/10/c70487df419d4120bc0a20789c3251c0.jpg!160x160",
+        "name": "大众",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174760,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.fxauto.com.cn/",
+        "id": 31,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/1227/06/d9d53385487c49599d79aa2d6921b4e2.jpg!160x160",
+        "name": "东风风行",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "https://www.dfmc.com.cn/show/xinnengyuan.html",
+        "id": 580,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0104/10/658f222df37344ed9218919b02767c6d.jpg!160x160",
+        "name": "东风新能源",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174761,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.dfyuan.com/dfxk/",
+        "id": 32,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/6ebb7f43e4f14100bc0a8b7027158782.jpg!160x160",
+        "name": "东风小康",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174753,
+        "country": "法国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.ds.com.cn/cn/zh/",
+        "id": 24,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/16/b412ef092513435bbddbb9f6e86ade5d.jpg!160x160",
+        "name": "DS",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 594651,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.dfyuan.com/dffg/index.php",
+        "id": 225,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/1227/06/cee33ed93159416c8360b3079d70bcc2.jpg!160x160",
+        "name": "东风风光",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.dfyufeng.com/",
+        "id": 426,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/6bda10ee031640f384158f272574fe86.jpg!160x160",
+        "name": "东风御风",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.dongfeng-citroen.com.cn/es500/",
+        "id": 407,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0114/03/e74e9f5c9a7f4975a1b95e9b286843e8.jpg!160x160",
+        "name": "东风富康",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626944,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.soueast-motor.com",
+        "id": 33,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0609/06/feb7d455602f4e69af85cca0467d41bb.jpg!160x160",
+        "name": "东南",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.evhouse.com.cn/",
+        "id": 618,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0820/03/2ea7b0c4b28e47efbe6278bbb04fa828.jpg!160x160",
+        "name": "电动屋",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174759,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.dfpv.com.cn",
+        "id": 30,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/7b55380be29d47cdb93c93ff05d5262c.jpg!160x160",
+        "name": "东风风神",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174757,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.dfac.com/",
+        "id": 28,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1130/10/40f4ef6379b44081a40ac94547dfa60d.jpg!160x160",
+        "name": "东风",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "D",
+        "homeUrl": "http://www.dfacrtt.cn/",
+        "id": 347,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/16/abb59478bef543539fc4b35022f613eb.jpg!160x160",
+        "name": "东风·瑞泰特",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "D"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174770,
+        "country": "中国",
+        "firstLetter": "F",
+        "homeUrl": "http://www.foton.com.cn/",
+        "id": 41,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0107/06/df38d222eaf2427eab24775e4681dba9.jpg!160x160",
+        "name": "福田",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626932,
+        "country": "日本",
+        "firstLetter": "F",
+        "homeUrl": "http://www.toyota.com.cn/",
+        "id": 37,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0107/06/6c4f411454ba4ff49b8b5a4d56186614.jpg!160x160",
+        "name": "丰田",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174769,
+        "country": "美国",
+        "firstLetter": "F",
+        "homeUrl": "http://www.ford.com.cn",
+        "id": 40,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0107/06/d66d08a8a9c848b8b2ee10985edd6c8d.jpg!160x160",
+        "name": "福特",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "F",
+        "homeUrl": "https://www.roewe.com.cn/rbrand/?ut_oi=1311343&ut_or=8135&ut_st=18&ut_cr=388806",
+        "id": 572,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/1030/06/d493542e5c2e4ab281a12bd024b1d771.jpg!160x160",
+        "name": "飞凡汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626943,
+        "country": "意大利",
+        "firstLetter": "F",
+        "homeUrl": "http://www.ferrari.cn/",
+        "id": 35,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0107/06/c06f6f20accd439ba818b14d562329cf.jpg!160x160",
+        "name": "法拉利",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "F",
+        "homeUrl": "https://www.chinaufo.cn/",
+        "id": 568,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0930/05/f0c165a50efa40089d6ea13e0d436669.jpg!160x160",
+        "name": "飞碟汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "F"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "G",
+        "homeUrl": "http://www.gacne.com.cn/",
+        "id": 333,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/1207/11/1bc61724d45b4204b514f582f3e34af9.jpg!160x160",
+        "name": "广汽埃安",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "G",
+        "homeUrl": "http://www.zhijunauto.com/",
+        "id": 378,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/0416/06/dd734319f06f480e96ee5fc5599fddde.jpg!160x160",
+        "name": "国机智骏",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "G",
+        "homeUrl": "https://www.human-horizons.com/home/hiphi",
+        "id": 397,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/1104/06/7dd77707e9a34db2827c8c6e51615c68.jpg!160x160",
+        "name": "高合汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "G",
+        "homeUrl": "http://www.gagc.com.cn/",
+        "id": 350,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/cf7425f71bac40888194b0b11e7abcad.jpg!160x160",
+        "name": "广汽集团",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174774,
+        "country": "中国",
+        "firstLetter": "G",
+        "homeUrl": "http://trumpchi.gacmotor.com/",
+        "id": 45,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0107/06/30cba8770c1d4e0396a0e4efec559bc6.jpg!160x160",
+        "name": "广汽传祺",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "G"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626930,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.faw-hongqi.com.cn/",
+        "id": 53,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/0413/10/e5f0e7b6f340480da2139d27abc939b8.jpg!160x160",
+        "name": "红旗",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "https://www.gac-nio.com/",
+        "id": 403,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/0e2761665e8b422baab403fadf2f430e.jpg!160x160",
+        "name": "合创",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.huachenxinri.com/",
+        "id": 576,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/1210/10/e84451565f6d4ab484185394606901b0.jpg!160x160",
+        "name": "华晨新日",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174778,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.higer.com/",
+        "id": 49,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/26e8f128fd1843e290e9273614c5d97b_160X160.png!160x160",
+        "name": "海格",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174779,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.haima.com/",
+        "id": 50,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0429/05/5d5956afb4ff4f2b99f33faeb858865d.jpg!160x160",
+        "name": "海马",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174781,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.chtcauto.cn/",
+        "id": 52,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/3cce5b3e00cf45bfbafd1ac293d196ba_160X160.png!160x160",
+        "name": "恒天",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.winnerwaymotors.com/",
+        "id": 579,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/1224/06/ff53b86bc84e4822834529f8cb4dc88f.jpg!160x160",
+        "name": "宏远汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.hengrunauto.com/index.html",
+        "id": 595,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0531/02/7baf0c2793514efc963d32c0d48aeea3.jpg!160x160",
+        "name": "恒润汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://1912045018.pool201-site.make.yun300.cn/index.html",
+        "id": 631,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/1025/05/2ebbcc5058ed403683986ede8e9351de.jpg!160x160",
+        "name": "华梓汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174785,
+        "country": "中国",
+        "firstLetter": "H",
+        "homeUrl": "http://www.huanghaimotors.com/cyindex.aspx",
+        "id": 56,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/a4e7064d812b456c9baa2f9fb05d8eed_160X160.png!160x160",
+        "name": "黄海",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "H"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 626951,
+        "country": "美国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.jeep.com.cn/",
+        "id": 57,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/593f180b6f7d4d87b89975028de061e4_160X160.png!160x160",
+        "name": "Jeep",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174793,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.xmjl.com/index.html",
+        "id": 64,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/58934b13ee56469a93e414ed6f53f116_160X160.png!160x160",
+        "name": "金旅",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174788,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.jac.com.cn",
+        "id": 59,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/8993e904b83747a5bb9b4bbf46424ad8_160X160.png!160x160",
+        "name": "江淮",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 570655,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.geely.com/",
+        "id": 58,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0107/06/a752c642e5624b71a6e9828753bc8d11.jpg!160x160",
+        "name": "吉利汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "https://geometry.geely.com/",
+        "id": 383,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/354a27784dda4438baeb9aacafc10700.jpg!160x160",
+        "name": "几何汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 570667,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.jmev.com/",
+        "id": 262,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/17/26bdc2b14c404370a5187b3282379fd6.jpg!160x160",
+        "name": "江铃集团新能源",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174792,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.kinglongvan.com.cn/index.php",
+        "id": 63,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/17/57ab86056f46436c990fac377fbda5ed.jpg!160x160",
+        "name": "金龙",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "https://www.zeekrlife.com/",
+        "id": 590,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0429/05/4b234b4b6a8a472da444216521acd7f1.jpg!160x160",
+        "name": "极氪",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174794,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.joylong.net",
+        "id": 65,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/029038f1b4f64c8396e063c44dfde634_160X160.png!160x160",
+        "name": "九龙",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174789,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "http://www.myjmc.com.cn/",
+        "id": 60,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/17/09db2b08e4fe45d7b66119eb6356c7d2.jpg!160x160",
+        "name": "江铃",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "J",
+        "homeUrl": "https://www.jetour.com.cn/",
+        "id": 337,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/16/897b7ca1059b47d1897940e43e43285e.jpg!160x160",
+        "name": "捷途",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "J"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174798,
+        "country": "中国",
+        "firstLetter": "K",
+        "homeUrl": "http://www.karryauto.cn/",
+        "id": 69,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/15/dce271344e804a7cb93268e26e1d5333.jpg!160x160",
+        "name": "开瑞",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174799,
+        "country": "美国",
+        "firstLetter": "K",
+        "homeUrl": "http://www.cadillac.com.cn/",
+        "id": 70,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/15/419d2379930141d38701dba58491bf2c.jpg!160x160",
+        "name": "凯迪拉克",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174875,
+        "country": "中国",
+        "firstLetter": "K",
+        "homeUrl": "http://www.njgdbus.com/",
+        "id": 143,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1127/18/bd65dc46036041c59687cd6bb442982d.jpg!160x160",
+        "name": "开沃汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174878,
+        "country": "中国",
+        "firstLetter": "K",
+        "homeUrl": "http://www.cowinhome.com/",
+        "id": 146,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/15/94b70bc0af6d44758ab8a0c741ca6e1d.jpg!160x160",
+        "name": "凯翼",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "K"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174816,
+        "country": "英国",
+        "firstLetter": "L",
+        "homeUrl": "www.landrover.com.cn",
+        "id": 86,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/184b6cab7459467c8044f0952850af2c_160X160.png!160x160",
+        "name": "路虎",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "https://www.voyah.com.cn/",
+        "id": 543,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0730/09/baac1507365946a2b402421d8b3b07ac.jpg!160x160",
+        "name": "岚图汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "英国",
+        "firstLetter": "L",
+        "homeUrl": "",
+        "id": 338,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2018/02/09/10/be1e435d895744b5b0be394798c8bf8d_160X160.png!160x160",
+        "name": "LEVC",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174814,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.greenwheel.com.cn/",
+        "id": 84,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/1222/04/ac10c6243d4541a293c27e14f19925ca.jpg!160x160",
+        "name": "陆地方舟",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174807,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.everus.cn/",
+        "id": 78,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/14/1a71434bceed41a8a6e437453742917f.jpg!160x160",
+        "name": "理念",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lynkco.com/",
+        "id": 286,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/10/27/17/03ab26c8fa984d06ae40e9885751aeac_160X160.png!160x160",
+        "name": "领克",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626940,
+        "country": "日本",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lexus.com.cn/cn/",
+        "id": 76,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/16/b1ea7b1d4fed48868b248e2f7f38ef7b.jpg!160x160",
+        "name": "雷克萨斯",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.leapmotor.com/",
+        "id": 343,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/2451f54a8e0447078a8cf36d7f8554d1.jpg!160x160",
+        "name": "零跑汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lingbox.net/",
+        "id": 536,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0507/12/de9a091b0597488a9b24d112318948d6.jpg!160x160",
+        "name": "凌宝汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.linktour.net",
+        "id": 357,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/05/b8d078e535bb4e3d9de3f41fb5286dba.jpg!160x160",
+        "name": "领途汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174806,
+        "country": "法国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.renault.cn/",
+        "id": 77,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/512388c904614fec8c627f107215b73b.jpg!160x160",
+        "name": "雷诺",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174874,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.levdeo.com/index.html",
+        "id": 142,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/dd0c26532e7740258370160eafd4cfdf.jpg!160x160",
+        "name": "雷丁",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 570670,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "http://auto.lifan.com/",
+        "id": 79,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/1222/04/9dfbfcc5ba744f98bb0afc646ae1e45c.jpg!160x160",
+        "name": "力帆汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "L",
+        "homeUrl": "https://www.lixiang.com/",
+        "id": 359,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1019/14/232263ef39e6417fa12d1847d2a6389c.jpg!160x160",
+        "name": "理想汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174812,
+        "country": "美国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lincoln.com.cn/",
+        "id": 82,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/7f978363fea143e1a4bd899feb6b5dfe.jpg!160x160",
+        "name": "林肯",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 898399,
+        "country": "德国",
+        "firstLetter": "L",
+        "homeUrl": "http://www.lorinserchina.com.cn",
+        "id": 74,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/93251a71561e4059ba9ecec2168f8ced_160X160.png!160x160",
+        "name": "Lorinser",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "L"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "M",
+        "homeUrl": "http://www.modernauto.cn/",
+        "id": 583,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0218/11/c55b4f4a03854faeb6c7cb4d2043dab1.jpg!160x160",
+        "name": "摩登汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174818,
+        "country": "英国",
+        "firstLetter": "M",
+        "homeUrl": "http://www.saicmg.com/",
+        "id": 88,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/38efa83a71bb4750a091eed66bdad8f0.jpg!160x160",
+        "name": "名爵",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174820,
+        "country": "日本",
+        "firstLetter": "M",
+        "homeUrl": "http://www.mazda.com.cn/",
+        "id": 90,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/ffcce073ab5045dd8b064f2d1a4f2b56.jpg!160x160",
+        "name": "马自达",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 626938,
+        "country": "英国",
+        "firstLetter": "M",
+        "homeUrl": "http://cars.mclaren.cn/",
+        "id": 93,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/9765c317eb5e4c5caede76e1489b36d4.jpg!160x160",
+        "name": "迈凯伦",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "M"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "N",
+        "homeUrl": "http://neta.hozonauto.com/",
+        "id": 353,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/05/346c29bf58f84463af7adccdc6c31fdd.jpg!160x160",
+        "name": "哪吒汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "N"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "O",
+        "homeUrl": "http://www.oraev.com/",
+        "id": 345,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/05/a04d407ed84d48efaee45a48ea18ed73.jpg!160x160",
+        "name": "欧拉",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "O"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "P",
+        "homeUrl": "http://hdqccn.com/",
+        "id": 582,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0118/10/944ce0f358bb48cfb16a8d76b91151d1.jpg!160x160",
+        "name": "朋克汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "瑞典",
+        "firstLetter": "P",
+        "homeUrl": "https://www.polestar.com/",
+        "id": 324,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/05/4381a56fe02f452a821a2e9b1b3783fe.jpg!160x160",
+        "name": "Polestar极星",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "P"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174829,
+        "country": "中国",
+        "firstLetter": "Q",
+        "homeUrl": "http://www.chery.cn/",
+        "id": 99,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/11/1dab437fafb0447f923408729e2d2bbb.jpg!160x160",
+        "name": "奇瑞",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174924,
+        "country": "中国",
+        "firstLetter": "Q",
+        "homeUrl": "http://www.eventmotors.com/",
+        "id": 195,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/e2342c3cc6b2463f87a76aea0d1b6c37_160X160.png!160x160",
+        "name": "前途",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174830,
+        "country": "中国",
+        "firstLetter": "Q",
+        "homeUrl": "http://www.venucia.com/home/index.php",
+        "id": 100,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1127/18/c8a25d1fb7c245768773ddcc02419369.jpg!160x160",
+        "name": "启辰",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174831,
+        "country": "韩国",
+        "firstLetter": "Q",
+        "homeUrl": "http://www.kia.com/cn/main.html",
+        "id": 101,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0323/05/1251ad2aa3474072bb6400095aace14c.jpg!160x160",
+        "name": "起亚",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "Q",
+        "homeUrl": "http://www.cherynewenergy.com/",
+        "id": 627,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0916/05/2dc6729ca83a4be0a1c7317000123113.jpg!160x160",
+        "name": "奇瑞新能源",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "Q"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174833,
+        "country": "中国",
+        "firstLetter": "R",
+        "homeUrl": "http://www.roewe.com.cn/",
+        "id": 103,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0415/03/950daad08d9846ce87fd42a1e0c10686.jpg!160x160",
+        "name": "荣威",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "R",
+        "homeUrl": "http://www.rc-ev.com/",
+        "id": 316,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1128/10/ec74bdc90b044e28bdd67e469e3586c8.jpg!160x160",
+        "name": "瑞驰新能源",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "R",
+        "homeUrl": "https://www.mapleauto.cn/#/home",
+        "id": 666,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0505/10/9c18ad6582894aa29d4adfcfc65d6dc0.jpg!160x160",
+        "name": "睿蓝汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "R",
+        "homeUrl": "http://www.cenntroauto.cn/",
+        "id": 352,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/05/09ad84b14eef44ec985ab259f57079e8.jpg!160x160",
+        "name": "容大智造",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 570672,
+        "country": "中国",
+        "firstLetter": "R",
+        "homeUrl": "http://car.autohome.com.cn/price/brand-246.html",
+        "id": 217,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/41dfe8ec7bae48b3846250d19e2d93c3_160X160.png!160x160",
+        "name": "瑞迈",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "R"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174842,
+        "country": "中国",
+        "firstLetter": "S",
+        "homeUrl": "http://www.saicmaxus.com/",
+        "id": 110,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/05/f9c98c2abada4143ae1fafc554f52a87.jpg!160x160",
+        "name": "上汽大通MAXUS",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174847,
+        "country": "中国",
+        "firstLetter": "S",
+        "homeUrl": "http://www.dongfeng-honda-ciimo.com/",
+        "id": 115,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/9c8be0818e65449d8efacddc87307e80_160X160.png!160x160",
+        "name": "思铭",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "S",
+        "homeUrl": "https://www.jac.com.cn/jacweb/shnew/",
+        "id": 346,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0228/05/8148eb445a814ccd8cc4c086f796d542.jpg!160x160",
+        "name": "思皓",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "S",
+        "homeUrl": "http://www.jinbeicq.com/",
+        "id": 320,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/09/30/15/21657428417242a9b9c5297ac80ee7be_160X160.png!160x160",
+        "name": "SRM鑫源",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174840,
+        "country": "日本",
+        "firstLetter": "S",
+        "homeUrl": "http://www.mitsubishi-motors.com.cn/index.shtml",
+        "id": 108,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0520/04/8c3b60fffe884129b934dd9bc3629469.jpg!160x160",
+        "name": "三菱",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 570653,
+        "country": "德国",
+        "firstLetter": "S",
+        "homeUrl": "http://china.smart.com/cn/index.html",
+        "id": 106,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/05/c3174b2d183b4ba7a95acb6627aaed32.jpg!160x160",
+        "name": "smart",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174841,
+        "country": "中国",
+        "firstLetter": "S",
+        "homeUrl": "http://www.tongjiaauto.com/Index.aspx",
+        "id": 109,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/14/dbbe4241bfff4731931cf69545a4c3cd_160X160.png!160x160",
+        "name": "陕汽通家",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "美国",
+        "firstLetter": "S",
+        "homeUrl": "http://songsanmotors.com/",
+        "id": 569,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0930/06/08069a2624a544cb87fdb855fa9508f0.jpg!160x160",
+        "name": "SONGSAN MOTORS",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "S",
+        "homeUrl": "http://www.shenzhouvehicle.com/",
+        "id": 542,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0723/04/44b3fd42ff274dfba4dad127169a69ec.jpg!160x160",
+        "name": "神州",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "S",
+        "homeUrl": "https://www.seres.cn/",
+        "id": 340,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/0411/16/b6e8dc9050d44c2d9836e442c60f6c91.jpg!160x160",
+        "name": "SERES赛力斯",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "S",
+        "homeUrl": "www.sunlongbus.com/",
+        "id": 619,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0902/04/c76e4f41fac646fea1ccb0ff530076de.jpg!160x160",
+        "name": "申龙客车",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "S"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 174851,
+        "country": "美国",
+        "firstLetter": "T",
+        "homeUrl": "http://www.teslamotors.com/zh_CN/",
+        "id": 119,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/06/f718ec40c8df4b1ba597131f3e0471e1.jpg!160x160",
+        "name": "特斯拉",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174852,
+        "country": "中国",
+        "firstLetter": "T",
+        "homeUrl": "http://www.denza.com/",
+        "id": 120,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0218/11/2c7bb3fdd0794b7fab7283270b196b24.jpg!160x160",
+        "name": "腾势",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "T",
+        "homeUrl": "https://www.enovatemotors.com/",
+        "id": 364,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1114/17/8dc71384077948df97d0fb3df82dcad7.jpg!160x160",
+        "name": "天际汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "T"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 570673,
+        "country": "中国",
+        "firstLetter": "W",
+        "homeUrl": "http://www.nextev.com/",
+        "id": 276,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/6ec0d6453e5f413eb107907a31b4b1e9_160X160.png!160x160",
+        "name": "蔚来",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174856,
+        "country": "中国",
+        "firstLetter": "W",
+        "homeUrl": "http://www.sgmw.com.cn/",
+        "id": 124,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0918/09/b8e3d3104b95448183cdd00a980f2c35.jpg!160x160",
+        "name": "五菱汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "W",
+        "homeUrl": "http://www.wm-motor.com/",
+        "id": 326,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/06/71f5a850756e41629682c5dfd60aed37.jpg!160x160",
+        "name": "威马汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 570662,
+        "country": "中国",
+        "firstLetter": "W",
+        "homeUrl": "https://www.wey.com/",
+        "id": 305,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/06/1a08404cd5b449b4b5ea966425b30191.jpg!160x160",
+        "name": "魏牌",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174855,
+        "country": "瑞典",
+        "firstLetter": "W",
+        "homeUrl": "http://www.volvocars.com.cn/",
+        "id": 123,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/1112/05/13a8d13a3c054e8294b592744d3eae6e.jpg!160x160",
+        "name": "沃尔沃",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "W"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 898668,
+        "country": "中国",
+        "firstLetter": "X",
+        "homeUrl": "http://www.xiaopeng.com/",
+        "id": 258,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/06/9fdd70ae0465484f8a11ad08382ddb4a.jpg!160x160",
+        "name": "小鹏",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174768,
+        "country": "中国",
+        "firstLetter": "X",
+        "homeUrl": "http://www.fqtmotor.com/",
+        "id": 39,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2015/04/16/15/13e2f557987d438daad3de4cd784ae0b_160X160.png!160x160",
+        "name": "新龙马汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "X",
+        "homeUrl": "http://www.henrey.cn/",
+        "id": 589,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0429/05/aec75342d4ee4baf8238c23e5d11f0cd.jpg!160x160",
+        "name": "小虎",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "X",
+        "homeUrl": "https://www.sgmw.com.cn/",
+        "id": 398,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/1107/06/6ac7e99ff9aa4c95b14dc40428b7c7b2.jpg!160x160",
+        "name": "新宝骏",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174861,
+        "country": "美国",
+        "firstLetter": "X",
+        "homeUrl": "http://www.chevrolet.com.cn/",
+        "id": 129,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1127/15/32e90f2852db42e3b678b78b0375d130.jpg!160x160",
+        "name": "雪佛兰",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "X",
+        "homeUrl": "https://www.newgonow.cn/",
+        "id": 665,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0429/03/3f4805b4eded4d8ca6de5fb6a9de3d4e.jpg!160x160",
+        "name": "新吉奥",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "X",
+        "homeUrl": "https://www.exeedcars.com/",
+        "id": 363,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1114/16/efaeaa7f46414135845fafd683a82052.jpg!160x160",
+        "name": "星途",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174859,
+        "country": "韩国",
+        "firstLetter": "X",
+        "homeUrl": "http://www.hyundai-motor.com.cn/",
+        "id": 127,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0514/10/f5988b2d3c8d4b17b4842fad3d073534.jpg!160x160",
+        "name": "现代",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174862,
+        "country": "法国",
+        "firstLetter": "X",
+        "homeUrl": "http://www.dongfeng-citroen.com.cn",
+        "id": 130,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1127/15/6ea15858d1c348888a4de3816a70693f.jpg!160x160",
+        "name": "雪铁龙",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "X",
+        "homeUrl": "https://www.sitechdev.com/",
+        "id": 344,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/0420/10/3d71e860063d4ceb971c074fb06db955.jpg!160x160",
+        "name": "新特汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "X"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.zhyle.com/",
+        "id": 387,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/0508/06/2500f71a9cb143e8aba4a1c0b19cad20.jpg!160x160",
+        "name": "银隆新能源",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.geelysc.com/index.asp",
+        "id": 389,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0819/03/22804f12690f436088d0c86e6098a913.jpg!160x160",
+        "name": "远程汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174863,
+        "country": "中国",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.yemaauto.cn/",
+        "id": 131,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/06/9207b3621eca4e998797dcac92e80145.jpg!160x160",
+        "name": "野马汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174864,
+        "country": "中国",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.faw.com.cn/",
+        "id": 132,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/06/184c2c0503dd454ab4ae4a74214d2ca4.jpg!160x160",
+        "name": "一汽",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 174865,
+        "country": "意大利",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.naveco.com.cn/v09/",
+        "id": 133,
+        "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/11/42f250f16a434d889580d165875f37a9_160X160.png!160x160",
+        "name": "依维柯",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.yudoauto.com/",
+        "id": 308,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1127/14/0be569b6e39c404683e577f805350ac4.jpg!160x160",
+        "name": "云度",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.yemaauto.cn/",
+        "id": 537,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0605/10/2af3e0ad36334852adc57974f1b703ba.jpg!160x160",
+        "name": "野马新能源",
+        "uniOper": false,
+        "vehicleType": 1
+      },
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "Y",
+        "homeUrl": "http://www.yutong.com/",
+        "id": 317,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2022/0111/06/60ca1bae2c4b41bda58bf6cd841bb760.jpg!160x160",
+        "name": "宇通客车",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "Y"
+  },
+  {
+    "brandList": [
+      {
+        "articleId": 0,
+        "country": "中国",
+        "firstLetter": "Z",
+        "homeUrl": "https://www.immotors.com/",
+        "id": 581,
+        "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0118/10/fed84e5b2a584e87bac809cf158912f0.jpg!160x160",
+        "name": "智己汽车",
+        "uniOper": false,
+        "vehicleType": 1
+      }
+    ],
+    "groupName": "Z"
+  }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE t_draft ADD COLUMN `session_read` BOOLEAN DEFAULT false;

@@ -1,0 +1,4 @@
+CREATE TABLE `t_sync_car_browse_history_item`(`_id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sync_id` TEXT NOT NULL, `object` TEXT, `user_id` TEXT NOT NULL, `sync_status` INTEGER, `create_time` INTEGER, `update_time` INTEGER);
+CREATE INDEX idx_syncid_userid_syncstatus ON t_sync_car_browse_history_item(sync_id,user_id,sync_status);
+CREATE TABLE `t_sync_car_contact_history_item`(`_id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sync_id` TEXT NOT NULL, `object` TEXT, `user_id` TEXT NOT NULL, `sync_status` INTEGER, `create_time` INTEGER, `update_time` INTEGER);
+CREATE INDEX idx_syncid_userid_syncstatus ON t_sync_car_contact_history_item(sync_id,user_id,sync_status);

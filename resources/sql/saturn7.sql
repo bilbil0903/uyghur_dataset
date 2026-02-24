@@ -1,0 +1,1 @@
+ALTER TABLE t_draft ADD COLUMN `content_insert_before` TEXT DEFAULT NULL;

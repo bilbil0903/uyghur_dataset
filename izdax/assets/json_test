@@ -1,0 +1,13 @@
+{
+  "error_code": 0,
+  "error_msg": "",
+  "data": {
+    "content_lang": 0,
+    "fee": 0,
+    "price": 0,
+    "fast_translate": 0,
+    "content_length": 0,
+    "estimated_time": 0,
+    "level": 0
+  }
+}

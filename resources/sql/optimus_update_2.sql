@@ -1,0 +1,1 @@
+CREATE TABLE `t_car_image`(`_id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `car_info_entity_id` INTEGER, `label` TEXT, `local_path` TEXT);

@@ -1,0 +1,31 @@
+@font-face {
+     font-family: 'MyCustomFont';
+     src: url('file:///android_asset/fonts/ALKATIP Basma Tom.TTF');
+   }
+
+*{
+    padding: 0;
+    margin: 0;
+    font-weight: 100;
+    font-family:"MyCustomFont";
+    font-style: normal;
+    text-decoration: none;
+    list-style: none;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+p
+  {
+  text-align:justify;
+  color:#434343;
+  }
+
+  a{
+  color:#0080ff;
+  text-decoration: none;
+  }
+
+  a:visited {
+  text-decoration: none;
+  }

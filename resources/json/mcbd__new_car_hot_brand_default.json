@@ -1,0 +1,137 @@
+[
+  {
+    "articleId": 174755,
+    "country": "德国",
+    "firstLetter": "D",
+    "homeUrl": "http://www.vw.com.cn/",
+    "id": 26,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0514/10/c70487df419d4120bc0a20789c3251c0.jpg!160x160",
+    "name": "大众"
+  },
+  {
+    "articleId": 626955,
+    "country": "日本",
+    "firstLetter": "B",
+    "homeUrl": "http://www.honda.com.cn/",
+    "id": 14,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/11/6f7dd9190cf4402f99abc5f157d5dc3f.jpg!160x160",
+    "name": "本田"
+  },
+  {
+    "articleId": 626932,
+    "country": "日本",
+    "firstLetter": "F",
+    "homeUrl": "http://www.toyota.com.cn/",
+    "id": 37,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/0823/04/4a15dba150b94be0bcc259ba926bd23d.jpg!160x160",
+    "name": "丰田"
+  },
+  {
+    "articleId": 174732,
+    "country": "德国",
+    "firstLetter": "A",
+    "homeUrl": "http://www.audi.cn/",
+    "id": 3,
+    "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/12/bffe02ef7a144da7824ce5beba0215f6_160X160.png!160x160",
+    "name": "奥迪"
+  },
+  {
+    "articleId": 626957,
+    "country": "德国",
+    "firstLetter": "B",
+    "homeUrl": "http://www.mercedes-benz.com.cn",
+    "id": 12,
+    "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2017/01/06/13/152cae1db3024024ba42c83e5eace56a_160X160.png!160x160",
+    "name": "奔驰"
+  },
+  {
+    "articleId": 174832,
+    "country": "日本",
+    "firstLetter": "R",
+    "homeUrl": "http://www.nissan.com.cn/",
+    "id": 102,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/1215/10/7c236e628a2343b1804118f78a183c2c.jpg!160x160",
+    "name": "日产"
+  },
+  {
+    "articleId": 174735,
+    "country": "德国",
+    "firstLetter": "B",
+    "homeUrl": "http://www.bmw.com.cn/",
+    "id": 6,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0514/10/2e983d36e0ca434c965d63b9fcf9bed3.jpg!160x160",
+    "name": "宝马"
+  },
+  {
+    "articleId": 174746,
+    "country": "美国",
+    "firstLetter": "B",
+    "homeUrl": "http://www.buick.com.cn/",
+    "id": 17,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/0516/11/6037c789918642e7881bef6dc9a8b152.jpg!160x160",
+    "name": "别克"
+  },
+  {
+    "articleId": 570655,
+    "country": "中国",
+    "firstLetter": "J",
+    "homeUrl": "http://www.geely.com/",
+    "id": 58,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0824/04/962214e2075d4e23b14bef5e709923da.jpg!160x160",
+    "name": "吉利汽车"
+  },
+  {
+    "articleId": 174859,
+    "country": "韩国",
+    "firstLetter": "X",
+    "homeUrl": "http://www.hyundai-motor.com.cn/",
+    "id": 127,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2020/0514/10/f5988b2d3c8d4b17b4842fad3d073534.jpg!160x160",
+    "name": "现代"
+  },
+  {
+    "articleId": 174777,
+    "country": "中国",
+    "firstLetter": "H",
+    "homeUrl": "http://www.haval.com.cn/",
+    "id": 48,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2018/1129/18/b793cf9894064dc68729741a4c7b94cd.jpg!160x160",
+    "name": "哈弗"
+  },
+  {
+    "articleId": 174855,
+    "country": "瑞典",
+    "firstLetter": "W",
+    "homeUrl": "http://www.volvocars.com.cn/",
+    "id": 123,
+    "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2018/03/06/17/44962c581fc34695ba3f9c6e7e589038_160X160.png!160x160",
+    "name": "沃尔沃"
+  },
+  {
+    "articleId": 626924,
+    "country": "中国",
+    "firstLetter": "C",
+    "homeUrl": "http://www.changan.com.cn",
+    "id": 21,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2019/0910/04/6a504bb7e86d42c28fda4ed2bab227b5.jpg!160x160",
+    "name": "长安"
+  },
+  {
+    "articleId": 174856,
+    "country": "中国",
+    "firstLetter": "W",
+    "homeUrl": "http://www.sgmw.com.cn/",
+    "id": 124,
+    "logoUrl": "http://cartype.image.mucang.cn/cartype-logo/2021/0824/04/593757d42f5e40878e0ffd2dcc1b76b5.jpg!160x160",
+    "name": "五菱汽车"
+  },
+  {
+    "articleId": 174769,
+    "country": "美国",
+    "firstLetter": "F",
+    "homeUrl": "http://www.ford.com.cn",
+    "id": 40,
+    "logoUrl": "http://cartype-image.mucang.cn/cartype-logo/2015/04/16/15/7d3de14913244924b260d00d84cf3073_160X160.png!160x160",
+    "name": "福特"
+  }
+]

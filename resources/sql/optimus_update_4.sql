@@ -1,0 +1,1 @@
+ALTER TABLE `t_sell_car_info` ADD COLUMN `transfer_times` INTEGER;

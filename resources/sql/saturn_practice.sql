@@ -1,0 +1,1 @@
+CREATE TABLE `t_practice` (`_id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,`question_id` INTEGER, `record_time` INTEGER,`duration` INTEGER,`kemu_style` TEXT);

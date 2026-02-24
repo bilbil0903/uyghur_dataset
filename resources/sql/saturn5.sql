@@ -1,0 +1,2 @@
+ALTER TABLE t_draft ADD COLUMN `video_path` TEXT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `audio_path` TEXT DEFAULT NULL;

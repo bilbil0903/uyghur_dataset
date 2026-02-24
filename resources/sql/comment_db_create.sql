@@ -1,0 +1,36 @@
+CREATE TABLE "t_comment_praise" (
+	 "_id" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+	 "user_id" TEXT(128,0) NOT NULL,
+	 "comment_id" INTEGER(11,0) NOT NULL,
+	 "zan_count" INTEGER(11,0) NOT NULL,
+	 "place_token" TEXT(128,0) NOT NULL
+);
+CREATE TABLE "t_comment_send_post" (
+	 "_id" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+	 "user_id" TEXT NOT NULL,
+	 "auth_token" TEXT NOT NULL,
+	 "parent_place_token" TEXT,
+	 "place_token" TEXT NOT NULL,
+	 "parent_topic" INTEGER,
+	 "topic" INTEGER NOT NULL,
+	 "content" TEXT NOT NULL,
+	 "student_dianping" INTEGER NOT NULL,
+	 "anonymity" INTEGER NOT NULL,
+	 "score1" INTEGER NOT NULL,
+	 "score2" INTEGER NOT NULL,
+	 "score3" INTEGER NOT NULL,
+	 "avg_score" FLOAT,
+	 "subject" INTEGER NOT NULL,
+	 "register_price" INTEGER,
+     "extra_price" INTEGER,
+     "images" TEXT,
+	 "create_time" INTEGER NOT NULL,
+	 "send_status" INTEGER,
+	 "send_status_message" TEXT,
+	 "take_drive_license_length_time" INTEGER,
+	 "tags" TEXT,
+	 "more_comments" TEXT,
+	 "course_name" TEXT,
+     "course_id" TEXT,
+     "price" FLOAT
+);

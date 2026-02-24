@@ -1,0 +1,9 @@
+ALTER TABLE t_draft ADD COLUMN `question_type_label_name` TEXT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `question_type_id` INT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `question_relative_car_name` TEXT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `question_relative_car_id` INT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `question_relative_car_logo` TEXT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `is_append` BOOLEAN DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `page_from` INT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `quote_data` TEXT DEFAULT NULL;
+ALTER TABLE t_draft ADD COLUMN `publish_success_action` INTEGER DEFAULT 0;

@@ -1,0 +1,1 @@
+ALTER TABLE t_draft ADD COLUMN `fail_count` INTEGER DEFAULT 0;

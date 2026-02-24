@@ -1,0 +1,1 @@
+ALTER TABLE "t_order" ADD COLUMN "order_main_type" INTEGER NULL;

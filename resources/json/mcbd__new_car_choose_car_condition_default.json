@@ -1,0 +1,52 @@
+[
+  {
+    "category": 1,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?minPrice=50000&maxPrice=80000",
+    "name": "5-8万"
+  },
+  {
+    "category": 1,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?minPrice=80000&maxPrice=100000",
+    "name": "8-10万"
+  },
+  {
+    "category": 1,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?minPrice=100000&maxPrice=150000",
+    "name": "10-15万"
+  },
+  {
+    "category": 1,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?minPrice=150000&maxPrice=200000",
+    "name": "15-20万"
+  },
+  {
+    "category": 1,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?minPrice=200000&maxPrice=250000",
+    "name": "20-25万"
+  },
+  {
+    "category": 3,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?levelList=sedan",
+    "name": "轿车"
+  },
+  {
+    "category": 3,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?levelList=otherSUV",
+    "name": "SUV"
+  },
+  {
+    "category": 3,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?fuelTypeList=dd,chd,zcs",
+    "name": "新能源"
+  },
+  {
+    "category": 3,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car?transmissionTypeList=at,tiptronic,cvt,ecvt,dct,amt,fgr,isr,smg",
+    "name": "自动档"
+  },
+  {
+    "category": 3,
+    "conditionUrl": "http://car.nav.mucang.cn/condition-select-car",
+    "name": "更多条件"
+  }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE t_draft ADD COLUMN `entry_type` INTEGER DEFAULT 0 ;

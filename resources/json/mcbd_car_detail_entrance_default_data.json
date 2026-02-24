@@ -1,0 +1,30 @@
+[
+  {
+    "title": "口碑",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__ic_chexi_koubei_black"
+  },
+  {
+    "title": "真实成交价",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__ic_chexi_chengjiaojia_black"
+  },
+  {
+    "title": "降价",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__ic_chexi_jiangjia_black"
+  },
+  {
+    "title": "二手车",
+    "type": "0",
+    "value": "",
+    "iconUrl": "",
+    "localIconUrl": "mcbd__ic_chexi_ershouche_black"
+  }
+]

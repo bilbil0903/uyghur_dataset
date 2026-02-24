@@ -1,0 +1,1 @@
+ALTER TABLE t_advert ADD COLUMN default_ad BOOLEAN

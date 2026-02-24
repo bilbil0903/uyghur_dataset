@@ -1,0 +1,3 @@
+ALTER TABLE "t_compare" ADD COLUMN "new_energy" INTEGER DEFAULT 0;
+ALTER TABLE "t_history" ADD COLUMN "new_energy" INTEGER DEFAULT 0;
+ALTER TABLE "t_favorite" ADD COLUMN "new_energy" INTEGER DEFAULT 0;

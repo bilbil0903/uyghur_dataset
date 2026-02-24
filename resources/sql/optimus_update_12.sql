@@ -1,0 +1,2 @@
+CREATE TABLE `t_car_compare`(`_id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `car_id` TEXT, `object` TEXT, `create_time`INTEGER, `update_time` INTEGER);t_car_modes_compare
+DROP TABLE IF EXISTS `t_car_modes_compare`;

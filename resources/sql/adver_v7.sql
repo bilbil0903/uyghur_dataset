@@ -1,0 +1,2 @@
+DROP TABLE  if EXISTS t_advert;
+CREATE TABLE if NOT EXISTS t_advert(_id integer primary key autoincrement,space_id integer,advert_data text,create_time integer,expired_time integer,check_time integer,default_ad BOOLEAN,tag_md5 text default null);

@@ -1,0 +1,1 @@
+ALTER TABLE t_advert ADD COLUMN tag_md5 text default null
